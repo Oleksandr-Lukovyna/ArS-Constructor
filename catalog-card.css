@@ -1,0 +1,7 @@
+#ars-constructor-card{display:flex;align-items:flex-start;gap:24px;box-sizing:border-box;width:50%;min-height:190px;padding:30px;border:1px solid #ddd;margin:20px 0}
+#ars-constructor-card .ars-card-cover{flex:0 0 90px}
+#ars-constructor-card img{display:block;width:100%;height:auto}
+#ars-constructor-card .ars-card-description{flex:1;min-width:0}
+#ars-constructor-card .ars-card-title{display:block;font-weight:700;line-height:1.5;margin-bottom:6px}
+#ars-constructor-card .ars-card-note{color:#777;font-size:14px;margin-top:8px}
+@media(max-width:768px){#ars-constructor-card{width:100%;padding:20px;gap:16px}}

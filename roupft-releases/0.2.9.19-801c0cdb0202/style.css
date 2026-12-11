@@ -1,0 +1,1068 @@
+/* ArS design tokens: shared semantic colors. Component geometry and cascade remain unchanged. */
+:root {
+  --ars-color-surface: #fff;
+  --ars-color-text: #243347;
+  --ars-color-accent: #263e58;
+  --ars-color-muted: #62758a;
+  --ars-color-icon-muted: #8294a6;
+  --ars-color-inactive: #9ba7b4;
+  --ars-color-border: #c4cfd9;
+  --ars-color-control-border: #bdc8d3;
+  --ars-color-panel-border: #cfd8e2;
+  --ars-color-divider: #e1e5e9;
+  --ars-color-panel-heading: #f3f5f7;
+  --ars-color-hover: #e2e8ef;
+  --ars-color-focus: #477ab4;
+  --ars-color-error: #a92743;
+  --ars-color-grip: #9aabba;
+}
+
+:root{--button-radius:5px;}
+*{box-sizing:border-box;}body{margin:0;padding:12px 14px;background:transparent;color:var(--ars-color-text);font:14px system-ui,sans-serif;}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--ars-color-surface);border-bottom:0;padding:0 0 8px;position:sticky;top:0;z-index:5;}header span{font-weight:500;}button,select,input{font:inherit;}button,select,summary{cursor:pointer;}button,select{background:var(--ars-color-surface);color:inherit;border:1px solid var(--ars-color-control-border);border-radius:var(--button-radius);padding:6px 10px;}button:disabled{opacity:.45;cursor:default;}button.active{background:var(--ars-color-accent);color:var(--ars-color-surface);}button:hover:not(:disabled){border-color:#496b90;}#workspace{display:flex;gap:12px;padding:0;align-items:flex-start;}.pane{flex:1;min-width:0;background:transparent;border:0;border-radius:0;padding:0;}.pane[hidden]{display:none;}.panehead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;}h2{font-size:17px;margin:4px 0 10px;}.tabletools,.pager{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0;}.pager{justify-content:center;}#tableWrap{overflow:auto;max-height:calc(100vh - 160px);border:1px solid var(--ars-color-border);}table{border-collapse:collapse;width:100%;font-size:13px;}th,td{padding:8px;border-bottom:1px solid var(--ars-color-divider);border-right:1px solid var(--ars-color-divider);text-align:left;min-width:125px;max-width:350px;overflow-wrap:anywhere;vertical-align:top;}th{background:var(--ars-legacy-color-1);position:sticky;top:0;z-index:1;}td:first-child,th:first-child{min-width:55px;width:55px;}th .headtools{display:flex;justify-content:space-between;align-items:center;gap:4px;}th .name{display:block;text-align:left;border:0;background:transparent;padding:4px 0;font-weight:600;white-space:normal;}th .grip{cursor:grab;}.filterbutton.active{background:var(--ars-legacy-color-12);color:var(--ars-legacy-color-13);}.dropdown{background:var(--ars-color-surface);box-shadow:0 6px 24px #0002;border:1px solid var(--ars-legacy-color-27);border-radius:5px;padding:10px;max-height:380px;overflow:auto;position:absolute;z-index:4;min-width:260px;max-width:min(470px,90vw);}.checkrow{display:flex;align-items:flex-start;gap:8px;margin:5px 0;overflow-wrap:anywhere;}.checkrow input{flex:none;}.filterpop{position:fixed;z-index:10;max-height:430px;overflow:auto;width:min(360px,95vw);background:var(--ars-color-surface);border:1px solid var(--ars-legacy-color-26);border-radius:8px;box-shadow:0 8px 25px #0003;padding:12px;}.filterpop input[type=search]{width:100%;padding:6px;}.filterlist{max-height:240px;overflow:auto;}.dock{position:relative;display:block;min-height:0;margin-top:10px;border:0;border-radius:0;background:transparent;padding:0;overflow:visible;}.dock:empty{margin-top:0;}.panel{border:1px solid var(--ars-color-panel-border);border-radius:7px;min-width:280px;max-width:min(100%,420px);background:var(--ars-color-surface);position:absolute;box-shadow:0 1px 3px rgba(0,0,0,.04);}.panel.dragging{z-index:20;box-shadow:0 16px 36px rgba(35,59,86,.22);transform:translateZ(0) scale(1.01);}.panel summary{display:flex;align-items:center;gap:8px;list-style:none;padding:10px;background:var(--ars-color-panel-heading);font-weight:600;}.panel summary::-webkit-details-marker{display:none;}.panel .chevron{margin-left:auto;border-right:2px solid;border-bottom:2px solid;width:8px;height:8px;transform:rotate(-45deg);margin-right:3px;}.panel[open] .chevron{transform:rotate(45deg);}.panelbody{padding:10px;}.grip{color:var(--ars-color-icon-muted);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;}.grip:active{cursor:grabbing;}
+
+.control{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0;}.control input[type=color]{width:42px;height:28px;flex:none;}.control input[type=range]{min-width:65px;flex:1;}.control input[type=text]{min-width:0;width:100%;}.rule{border-bottom:1px solid var(--ars-color-divider);padding:6px 0;}.rule small{display:block;color:var(--ars-legacy-color-14);}#schema{width:100%;height:auto;min-height:180px;}#graph{position:relative;height:var(--ars-graph-height,65vh);min-height:340px;border:0;background:var(--ars-color-surface);overflow:hidden;}#graphHint{padding:24px;color:var(--ars-color-muted);}#bibliography{border:1px solid var(--ars-legacy-color-25);border-radius:5px;margin-top:8px;padding:10px;max-height:250px;overflow:auto;}#bibliography[hidden]{display:none;}#bibliography dl{display:grid;grid-template-columns:minmax(100px,1fr) 2fr;gap:4px;font-size:12px;}#bibliography dd{margin:0;overflow-wrap:anywhere;}#bibliography dt{font-weight:600;}small{color:var(--ars-color-muted);}#status{max-width:50ch;}tr:hover td{background:var(--ars-legacy-color-2);}@media(max-width:850px){#workspace{flex-direction:column;}.pane{width:100%;}header{position:static;}}
+
+/* Числові параметри: однакова ширина, незалежна від довжини підпису. */
+.control input[type=number]{flex:0 0 88px;width:88px;min-width:0;padding:5px 7px;border:1px solid var(--ars-color-control-border);border-radius:5px;background:var(--ars-color-surface);color:inherit;text-align:right;font-variant-numeric:tabular-nums;}
+.control input[type=number]:focus{outline:2px solid var(--ars-color-focus);outline-offset:1px;}
+
+/* Integrated relation diagram and editor. */
+.schema-section{display:grid;gap:7px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--ars-color-divider);}
+.schema-section>button{justify-self:start;}
+.relation-schema{display:block;width:100%;height:auto;touch-action:none;user-select:none;-webkit-user-select:none;}
+.schema-node{cursor:crosshair;outline:none;}
+.schema-node:focus .schema-hit,.schema-node:hover .schema-hit,.schema-node.schema-target .schema-hit,.schema-node.schema-source .schema-hit{stroke:#738597;stroke-width:1.5;stroke-dasharray:3 2;}
+.relation-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:8px;}
+.relation-rule{padding:8px 0;}
+.relation-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 30px;gap:6px;align-items:end;}
+.relation-pair .control{display:grid;gap:4px;min-width:0;margin:0 0 6px;font-size:12px;}
+.relation-pair select{width:100%;min-width:0;max-width:100%;padding:4px;}
+.relation-remove{font-size:22px;line-height:1;padding:3px;margin-bottom:6px;}
+.relation-label{width:100%;min-width:0;padding:5px 8px;border:1px solid var(--ars-color-control-border);border-radius:5px;}
+.schema-dialog{width:min(95vw,1000px);max-height:92vh;padding:16px;border:1px solid var(--ars-legacy-color-24);border-radius:5px;background:var(--ars-color-surface);color:var(--ars-color-text);overflow:auto;}
+.schema-dialog .relation-toolbar{justify-content:space-between;}
+.schema-dialog .relation-schema{max-height:76vh;}
+
+/* Акцентні дії редактора відношень. */
+.rule-editor .relation-toolbar .relation-add{background:var(--ars-legacy-color-17);border-color:#A7C960;color:var(--ars-legacy-color-19);}
+.rule-editor .relation-toolbar .relation-add:hover:not(:disabled){background:var(--ars-legacy-color-18);border-color:#719D28;}
+.rule-editor .relation-toolbar .relation-clear{margin-left:auto;background:var(--ars-legacy-color-20);border-color:#DFA3B1;color:var(--ars-legacy-color-22);}
+.rule-editor .relation-toolbar .relation-clear:hover:not(:disabled){background:var(--ars-legacy-color-21);border-color:#C66B85;}
+.relation-pair{align-items:center;}
+.relation-pair .control{margin:0 0 6px;}
+.relation-remove{align-self:center;}
+
+/* Автономні панелі: фіксована ширина у межах доступної області. */
+.dock>.panel{width:100%;min-width:0;max-width:none;}
+/* Живий перегляд перестановки колонок. */
+#tableWrap{isolation:isolate;}
+#tableWrap th .grip{touch-action:none;user-select:none;-webkit-user-select:none;}
+#tableWrap .column-dragging{user-select:none;-webkit-user-select:none;cursor:grabbing;}
+#tableWrap .column-dragging td{position:relative;background:var(--ars-color-surface);}
+#tableWrap .column-dragging th,#tableWrap .column-dragging td{transform:translateX(var(--column-shift,0px));transition:transform 140ms ease-out;}
+#tableWrap .column-dragging .column-lifted{transition:none;z-index:3;background:var(--ars-legacy-color-3);box-shadow:inset 1px 0 #a9bbc9,inset -1px 0 #a9bbc9,4px 0 8px -3px #24334755,-4px 0 8px -3px #24334755;}
+#tableWrap .column-dragging th.column-lifted{z-index:4;background:var(--ars-legacy-color-4);}
+#tableWrap .column-dragging th:not(.column-lifted){z-index:2;}
+#tableWrap .column-dragging .column-lifted .grip{cursor:grabbing;}
+@media(prefers-reduced-motion:reduce){#tableWrap .column-dragging th,#tableWrap .column-dragging td{transition:none;}}
+
+.panel-section{border-top:0;margin-top:12px;padding-top:0;}
+.panel-section>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;list-style:none;}
+.panel-section>summary::-webkit-details-marker{display:none;}
+.panel-section>summary::after{content:"";width:8px;height:8px;flex:none;margin-right:5px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);}
+.panel-section[open]>summary::after{transform:rotate(45deg);}
+.panel-section .control span{min-width:0;overflow-wrap:anywhere;}
+.panel-section .control input[type=color]{flex:0 0 42px;}
+
+/* Три блоки по ширині; координати визначає app.mjs, не автоматичне masonry. */
+.dock>.panel{width:calc((100% - 20px)/3);min-width:0;max-width:none;transition:top 140ms ease-out,left 140ms ease-out;}
+.dock>.panel.dragging{transition:none;transform:none;}
+.panel>summary{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;}
+.panel.dragging>summary{cursor:grabbing;}
+.panelTitle{flex:1;min-width:0;overflow-wrap:anywhere;}
+.panelToggle{display:grid;place-items:center;flex:0 0 30px;width:30px;height:26px;padding:0;border:0;background:transparent;cursor:pointer;}
+.panelToggle .chevron{margin:0 3px 0 0;}
+.panel>summary .panelToggle:focus-visible{outline:2px solid var(--ars-color-focus);}
+.graph-stage{position:relative;}
+@media(prefers-reduced-motion:reduce){.dock>.panel{transition:none;}}
+
+/* Експорт публікацій: фізичний розмір, роздільна здатність, легенда. */
+.export-dialog{width:min(520px,95vw);max-height:92vh;padding:18px;border:1px solid var(--ars-legacy-color-24);border-radius:7px;background:var(--ars-color-surface);color:var(--ars-color-text);overflow:auto;box-shadow:0 15px 40px #24334726;}
+.export-dialog::backdrop{background:#24334742;}
+.export-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;}.export-heading h2{margin:0;}.export-heading button{font-size:20px;line-height:1;}
+.export-form{display:grid;gap:9px;}.export-field{display:flex;align-items:center;justify-content:space-between;gap:10px;}.export-field[hidden]{display:none;}.export-field select,.export-field input{min-width:0;max-width:62%;}.export-field input{width:90px;border:1px solid var(--ars-color-control-border);border-radius:5px;padding:6px;text-align:right;}.export-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;}.export-info{margin:0;color:var(--ars-color-muted);font-variant-numeric:tabular-nums;}.export-error{color:var(--ars-color-error);margin:0;}.export-error:empty{display:none;}.export-actions{display:flex;justify-content:flex-end;gap:8px;border-top:1px solid var(--ars-color-divider);padding-top:10px;}.export-form .checkrow{margin:2px 0;}@media(max-width:450px){.export-pair{grid-template-columns:1fr;}}
+
+/* Віджет: відступи без рамок, один заголовок, доступна висота графа. */
+
+header nav{display:flex;gap:4px;flex-wrap:wrap;}
+.toolbar-stats{margin-left:auto;color:var(--ars-color-muted);font-size:12px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;}
+.pane>.tabletools{margin:0 0 8px;}
+#graphPane>.dock:empty{height:0!important;margin:0!important;min-height:0!important;}
+#bibliography[hidden]{display:none!important;margin:0!important;padding:0!important;border:0!important;}
+@media(max-width:600px){body{padding:10px;}.toolbar-stats{margin-left:0;}header{gap:8px;}}
+
+/* Дві вкладки. Звичайний стан розміщення не займає місця на екрані. */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+#notice{margin:0 0 8px;color:var(--ars-color-error);font-size:13px;overflow-wrap:anywhere;}
+#notice[hidden]{display:none;}
+/* Ручне змінення розмірів: рух за межу клітинки, без зміни даних. */
+#tableWrap table.table-sized{table-layout:fixed;max-width:none;}
+
+#tableWrap table.table-sized th .headtools{gap:2px;}
+#tableWrap table.table-sized th .filterbutton{padding:3px 5px;}
+#tableWrap table.table-sized th .name{max-width:100%;overflow-wrap:anywhere;}
+#tableWrap .row-sized{height:var(--row-height);}
+#tableWrap .row-sized td{padding-top:4px;padding-bottom:4px;}
+#tableWrap .row-sized .cell-content{max-height:calc(var(--row-height) - 9px);overflow:auto;overscroll-behavior:contain;}
+#tableWrap table.resize-col,#tableWrap table.resize-col td,#tableWrap table.resize-col th,#tableWrap table.resize-col .cell-content{cursor:col-resize;}
+#tableWrap table.resize-row,#tableWrap table.resize-row td,#tableWrap table.resize-row th,#tableWrap table.resize-row .cell-content{cursor:row-resize;}
+#tableWrap table.table-resizing{user-select:none;-webkit-user-select:none;}
+
+/* Реєстр: центровані вкладки, зовнішня межа лише таблиці, розмір заголовка. */
+header{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;}
+header nav{grid-column:2;justify-self:center;flex-wrap:nowrap;}
+@media(max-width:640px){header{grid-template-columns:1fr;gap:8px;}header nav{grid-column:1;justify-self:center;}}
+#tableWrap .row-sized th{padding-top:4px;padding-bottom:4px;}
+#tableWrap .row-sized .header-content{max-height:calc(var(--row-height) - 9px);overflow:auto;overscroll-behavior:contain;}
+.page-size{display:flex;align-items:center;gap:6px;}
+.page-size select{padding:5px 8px;}
+
+/* Спільні налаштування: відсутні в потоці документа, поки шестерню не натиснуто. */
+#graphSettingsDock[hidden]{display:none!important;height:0!important;margin:0!important;}
+header{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;}
+header nav{grid-column:2;grid-row:1;justify-self:center;}
+#settingsToggle{grid-column:3;grid-row:1;justify-self:end;display:grid;place-items:center;width:34px;height:34px;padding:5px;}
+#settingsToggle svg{display:block;pointer-events:none;}
+#settingsToggle:focus-visible{outline:2px solid var(--ars-color-focus);outline-offset:2px;}
+@media(max-width:640px){header{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);}}
+
+/* Fixed, symmetric toolbar: switching views never changes the center anchor. */
+html{scrollbar-gutter:stable both-edges;}
+#widgetToolbar{display:grid;grid-template-columns:minmax(0,1fr) 164px minmax(0,1fr);grid-template-rows:36px;align-items:center;gap:8px;padding-bottom:8px;min-height:44px;}
+#toolbarLeft{grid-column:1;grid-row:1;min-width:0;display:flex;align-items:center;gap:6px;}
+#toolbarRight{grid-column:3;grid-row:1;min-width:0;display:flex;align-items:center;justify-content:flex-end;gap:5px;}
+#graphTools{display:flex;align-items:center;gap:5px;margin:0;min-width:0;flex-wrap:nowrap;}
+#graphTools[hidden],#graphStats[hidden]{display:none!important;}
+#tablePager{margin:8px 0 0;gap:8px;justify-content:center;flex-wrap:wrap;font-size:12px;}
+#tablePager button,#tablePager select{padding:4px 6px;}
+#matrixStats,#graphStats{margin:0;white-space:nowrap;}
+#graphStats{min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;}
+#graphTools{justify-content:flex-end;flex:0 0 auto;gap:5px;}
+#graphTools button{white-space:nowrap;padding:5px 7px;font-size:13px;height:32px;}
+#settingsToggle{flex:0 0 34px;}
+#graphTools #restart{width:32px;padding:4px;display:grid;place-items:center;flex:none;}
+#restart .build-refresh{display:none;}
+#restart[data-mode=refresh] .build-waypoints{display:none;}
+#restart[data-mode=refresh] .build-refresh{display:block;}
+#graphTools #transportToggle{display:inline-flex;align-items:center;justify-content:center;gap:0;width:42px;height:32px;padding:4px 5px;flex:none;}
+#transportToggle .transport-icon{display:block;flex:none;pointer-events:none;}
+#transportToggle .transport-play,#transportToggle .transport-stop{color:var(--ars-color-inactive);transition:color 150ms ease;}
+#transportToggle[data-state=ready] .transport-play,#transportToggle[data-state=running] .transport-play,#transportToggle[data-state=paused] .transport-stop{color:var(--ars-color-accent);}
+#transportToggle:disabled{opacity:.48;}
+#transportToggle:focus-visible{outline:2px solid var(--ars-color-focus);outline-offset:2px;}
+@media(prefers-reduced-motion:reduce){#transportToggle .transport-play,#transportToggle .transport-stop{transition:none;}}
+.transport-slash{color:var(--ars-color-icon-muted);pointer-events:none;}
+#graphTools .compact-icon{display:block;}
+#graphTools #fit,#graphTools #exportImage{width:32px;padding:4px;display:grid;place-items:center;flex:none;}
+/* Перша клітинка: лише номер рядка. */
+.registry-header{display:flex;flex-direction:column;align-items:center;gap:4px;}
+#tableWrap th[data-column="__row__"]{left:0;z-index:5;}
+#tableWrap td[data-column="__row__"]{position:sticky;left:0;z-index:1;background:var(--ars-color-surface);}
+#tableWrap .column-dragging th[data-column="__row__"]{z-index:6;}
+#tableWrap .column-dragging td[data-column="__row__"]{position:sticky;left:0;z-index:4;}
+
+.registry-actions{display:grid;gap:5px;border-bottom:1px solid var(--ars-color-divider);padding-bottom:10px;margin-bottom:10px;}
+.registry-actions button{text-align:left;}
+#columnMenu{margin-top:8px;}
+#columnMenu>button{margin:0 5px 5px 0;}
+/* Compact icons preserve a single row on ordinary laptop widths. */
+
+/* On truly narrow screens both views use the same two-row geometry. */
+@media(max-width:900px){#graphStats{font-size:11px;}#tablePager{flex-wrap:wrap;}}
+
+/* Реєстр: розмір матриці вгорі, пагінація під таблицею. */
+#matrixStats{display:block;overflow:hidden;text-overflow:ellipsis;}
+#tablePager .page-size-label{display:inline;}
+
+.density-control output{flex:0 0 34px;text-align:right;font-variant-numeric:tabular-nums;}
+.density-control input[type=range]{min-width:45px;}
+
+
+/* Sigma 3 малює hoverNodes поверх hovers. Підпис має бути над диском,
+   але шар mouse мусить залишитися верхнім для взаємодії. */
+#graph .sigma-hovers{z-index:1;pointer-events:none;}
+#graph .sigma-mouse{z-index:2;}
+
+/* Безшовна вкладка графа. Межі лише по краях iframe та окремих елементів. */
+html[data-view="graph"]{overflow:hidden;scrollbar-gutter:auto;}
+html[data-view="graph"] body{overflow:hidden;}
+html[data-view="graph"] #widgetToolbar{position:relative;z-index:5;background:transparent;pointer-events:none;}
+html[data-view="graph"] #widgetToolbar button{pointer-events:auto;}
+html[data-view="graph"] #graphStats{background:var(--ars-color-surface);border-radius:4px;padding:3px 6px;}
+/* Не робимо напівпрозорим тло неактивних кнопок. */
+#graphTools button:disabled{opacity:1;color:var(--ars-legacy-color-15);background:var(--ars-color-surface);}
+html[data-view="graph"] #notice:not([hidden]){position:relative;z-index:6;width:fit-content;max-width:100%;padding:4px 6px;background:var(--ars-color-surface);border-radius:4px;}
+#graphPane{position:fixed;inset:0;width:auto;min-width:0;isolation:isolate;z-index:0;overflow:hidden;}
+#graphPane>.graph-stage{position:absolute;inset:0;overflow:hidden;}
+#graphPane #graph{position:absolute;inset:0;width:100%;height:100%;min-height:0;}
+#graphOverlays{position:absolute;z-index:4;left:14px;right:14px;bottom:12px;max-height:max(0px,calc(100% - var(--ars-overlay-top,64px) - 12px));display:flex;flex-direction:column;gap:8px;pointer-events:none;}
+#graphOverlays>#bibliography{flex:0 0 auto;max-height:min(250px,35vh);margin:0;background:var(--ars-color-surface);pointer-events:auto;}
+#graphOverlays>.dock-frame>#graphSettingsDock{flex:0 1 auto;min-height:0;margin:0;overflow:auto;pointer-events:none;overscroll-behavior:contain;}
+#graphOverlays>.dock-frame>#graphSettingsDock>.panel{pointer-events:auto;background:var(--ars-color-surface);}
+#graphOverlays>.dock-frame>#graphSettingsDock>.panel>summary{border-radius:6px 6px 0 0;}
+#graphOverlays>.dock-frame>#graphSettingsDock>.panel:not([open])>summary{border-radius:6px;}
+@media(max-width:600px){#graphOverlays{left:10px;right:10px;bottom:10px;max-height:max(0px,calc(100% - var(--ars-overlay-top,64px) - 10px));}}
+
+/* Незалежне прокручування: summary не належить до області скролу. */
+.dock[hidden]{display:none!important;height:0!important;margin:0!important;}
+.dock>.panel{overflow:hidden;}
+.dock>.panel>.panelbody{overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;min-height:0;}
+.dock>.panel:not([open])>.panelbody{display:none;}
+.dock>.panel>summary{position:relative;z-index:1;border-radius:6px 6px 0 0;}
+.dock>.panel:not([open])>summary{border-radius:6px;}
+/* Полотно не змінюється. Доки не прокручуються; лише їхні панелі. */
+#graphOverlays{top:var(--ars-overlay-top,64px);max-height:none;}
+#graphOverlays>.dock-frame>#graphSettingsDock{flex:1 1 0;height:auto;min-height:0;overflow:visible;pointer-events:none;}
+#graphOverlays>#bibliography{margin-top:auto;}
+
+
+@media(max-width:600px){#graphOverlays{max-height:none;}}
+
+/* Верхня межа — окрема ручка зміни висоти, заголовок — переміщення. */
+.dock>.panel.resizing{transition:none;}
+
+
+
+
+
+
+/* Registry-only relation editor; graph overlays retain their original layout. */
+
+
+
+
+
+
+
+
+#registryRelations{padding:0 0 4px;}
+/* One scrollport for registry settings. The diagram and its actions pin together. */
+
+
+#registryRelations .schema-sticky{position:sticky;top:0;z-index:2;background:var(--ars-color-surface);padding:6px 0 8px;border-bottom:1px solid var(--ars-color-divider);}
+#registryRelations .rule-editor{padding-top:2px;}
+#registryRelations .schema-sticky .relation-add{background:var(--ars-legacy-color-17);border-color:#A7C960;color:var(--ars-legacy-color-19);}
+#registryRelations .schema-sticky .relation-add:hover:not(:disabled){background:var(--ars-legacy-color-18);border-color:#719D28;}
+#registryRelations .schema-sticky .relation-clear{margin-left:auto;background:var(--ars-legacy-color-20);border-color:#DFA3B1;color:var(--ars-legacy-color-22);}
+#registryRelations .schema-sticky .relation-clear:hover:not(:disabled){background:var(--ars-legacy-color-21);border-color:#C66B85;}
+#registryRelations .schema-section{margin-bottom:6px;padding-bottom:6px;}
+#registryRelations .relation-schema{max-height:min(280px,max(90px,calc(var(--schema-viewport-height,600px) - 175px)));}
+#registryRelations .relation-toolbar{margin-bottom:0;}
+#registryRelations .relation-add{font-size:18px;line-height:1;padding:4px 12px;}
+.relation-list{max-height:none;min-height:0;overflow:visible;padding:0 4px 0 2px;}
+.relation-list .relation-rule{border-radius:4px;padding:8px 5px;}
+.relation-list .relation-rule.relation-selected{background:var(--ars-legacy-color-5);box-shadow:inset 3px 0 var(--ars-color-focus);}
+.schema-edge{cursor:pointer;outline:none;}
+.schema-edge:hover .schema-edge-visible,.schema-edge:focus-visible .schema-edge-visible,.schema-edge.relation-selected .schema-edge-visible{stroke-width:4;}
+
+/* Реєстр: регулятори; граф: попередня шестерня. */
+
+.schema-node{cursor:grab;}
+.schema-node.schema-moving,.schema-node.schema-moving .schema-move{cursor:grabbing;}
+.schema-connect{cursor:crosshair;outline:none;}
+.schema-connect:hover circle,.schema-connect:focus-visible circle{stroke-width:3;}
+.schema-delete{cursor:pointer;outline:none;}
+.schema-delete:not(.relation-selected){display:none;}
+.schema-delete:hover circle,.schema-delete:focus-visible circle{fill:var(--ars-legacy-color-20);stroke-width:2.5;}
+
+/* 0.1.2: one persistent canvas, unchanged table geometry, one shared floating dock. */
+#tablePane{position:relative;z-index:1;pointer-events:none;}
+#tableWrap{background:var(--ars-color-surface);pointer-events:auto;}
+#tablePager{pointer-events:none;}
+#tablePager button,#tablePager select,#tablePager .page-size-label,#pageInfo{pointer-events:auto;background:var(--ars-color-surface);}
+#widgetToolbar{position:relative;z-index:5;background:transparent;pointer-events:none;}
+#widgetToolbar button{pointer-events:auto;}
+#toolbarLeft{gap:4px;flex-wrap:wrap;align-content:center;}
+
+#matrixStats,#graphStats,#toolbarLeft .stats-separator{background:var(--ars-color-surface);border-radius:4px;padding:2px 3px;white-space:nowrap;overflow:visible;text-overflow:clip;font-size:12px;}
+#graphStats.stale{color:var(--ars-color-muted);}
+#toolbarSurface #settingsToggle{width:32px;height:32px;flex:0 0 32px;padding:4px;}
+#graphOverlays{position:fixed;z-index:4;top:var(--ars-overlay-top,64px);bottom:12px;}
+#graphOverlays>.dock-frame>#graphSettingsDock.dock-overflow{overflow-y:auto;pointer-events:auto;}
+html[data-view=table] #bibliography{display:none;}
+#notice:not([hidden]){position:relative;z-index:6;background:var(--ars-color-surface);}
+#graphSettingsDock .panelbody{scrollbar-gutter:stable;overflow-anchor:none;}
+#graphSettingsDock .registry-actions{border:0;margin:0;padding:0;}
+#graphSettingsDock #columnMenu{margin:0;max-height:none;overflow:visible;}
+#graphSettingsDock [data-panel=schema] .panelbody{padding-top:0;}
+#graphSettingsDock [data-panel=schema] .schema-sticky{top:0;}
+#graphSettingsDock [data-panel=schema] .relation-schema{max-height:min(280px,max(90px,calc(var(--schema-viewport-height,600px) - 175px)));}
+#graphSettingsDock [data-panel=schema] .schema-section{gap:3px;}
+#graphSettingsDock [data-panel=schema] .schema-section>small{font-size:11px;}
+@media(max-width:900px){#toolbarLeft{gap:0 3px;}#matrixStats,#graphStats,#toolbarLeft .stats-separator{font-size:11px;padding:1px 2px;}}
+@media(max-width:650px){#widgetToolbar{grid-template-rows:36px auto;}#toolbarLeft{grid-column:1/-1;grid-row:2;justify-content:flex-start;}}
+@media(max-width:590px){#widgetToolbar{grid-template-rows:36px auto auto;}#toolbarRight{grid-column:1/-1;grid-row:2;}#toolbarLeft{grid-row:3;}}
+/* Preserve the same viewport frame across views, even with classic scrollbars. */
+html[data-view=graph]{scrollbar-gutter:stable both-edges;}
+#graphPane{left:50%;right:auto;width:100vw;transform:translateX(-50%);}
+
+/* 0.1.5: registry filter controls, matching toolbar icon geometry. */
+#tableWrap{border-radius:5px;}
+#tableWrap th .filterbutton,#tableWrap table.table-sized th .filterbutton{display:grid;place-items:center;flex:none;width:32px;height:32px;padding:4px;}
+#tableWrap th .filterbutton svg{display:block;pointer-events:none;}
+
+/* 0.1.5: independent table typography and cell geometry. Toolbar icons and outer border stay fixed. */
+#tableWrap table{font-size:var(--table-font,12px);}
+#tableWrap th,#tableWrap td{padding:var(--table-padding,6.4px);min-width:var(--table-min-col,100px);max-width:var(--table-max-col,280px);}
+#tableWrap th[data-column="__row__"],#tableWrap td[data-column="__row__"]{min-width:var(--table-number-col,44px);width:var(--table-number-col,44px);}
+#tableWrap table.table-sized th,#tableWrap table.table-sized td{min-width:0;max-width:none;width:auto;}
+#tableWrap th .name{padding:var(--table-name-padding,3.2px) 0;}
+#tableWrap .row-sized th,#tableWrap .row-sized td{padding-top:var(--table-row-padding,3.2px);padding-bottom:var(--table-row-padding,3.2px);}
+#tableWrap .row-sized .header-content,#tableWrap .row-sized .cell-content{max-height:max(0px,calc(var(--row-height) - var(--table-row-inset,7.2px)));}
+
+
+/* 0.1.6: independent row/header geometry and three header scroll modes. */
+#tableWrap td{padding:var(--table-body-padding,3.2px);}
+#tableWrap th{font-size:var(--table-header-font,12px);padding:var(--table-header-padding,3.2px);top:var(--header-sticky-top,0px);}
+#tableWrap[data-header-mode=normal] th{position:relative;top:auto;z-index:0;}
+#tableWrap[data-header-mode=normal] th[data-column="__row__"]{position:sticky;left:0;top:auto;z-index:1;}
+#tableWrap .row-sized td,#tableWrap .row-sized th{padding-top:var(--row-cell-padding,0px);padding-bottom:var(--row-cell-padding,0px);}
+#tableWrap .row-sized .cell-content,#tableWrap .row-sized .header-content{max-height:max(1px,calc(var(--row-height) - 2 * var(--row-cell-padding,0px) - 1px));overflow:auto;overscroll-behavior:auto;}
+.registry-appearance-group+.registry-appearance-group{border-top:1px solid var(--ars-color-divider);padding-top:10px;margin-top:10px;}
+.registry-appearance-group .control{gap:5px;}
+.registry-appearance-group .control select{min-width:0;max-width:60%;}
+.table-height-controls{display:flex;flex-direction:column;gap:4px;}
+.table-height-controls .control{margin-bottom:2px;}
+.table-height-controls .height-mode{font-size:11px;}
+
+/* 0.1.8: safe centering, separate padding and bottom clip. */
+#tableWrap{display:flex;flex-direction:column;align-items:flex-start;border:0;border-radius:0;overflow:auto;overscroll-behavior:contain;}
+#tableWrap table.table-sized{flex:none;margin:auto;border:1px solid var(--ars-color-border);}
+#tableWrap table.table-sized td,#tableWrap table.table-sized th{padding:0;}
+#tableWrap .cell-content,#tableWrap .header-content{display:block;box-sizing:border-box;min-width:0;max-width:100%;overflow:hidden;overflow-wrap:anywhere;text-overflow:clip;}
+#tableWrap .cell-content{padding:var(--table-body-padding,3.2px) min(var(--table-body-padding,3.2px),45%);}
+#tableWrap .header-content{padding:var(--table-header-padding,3.2px) min(var(--table-header-padding,3.2px),45%);}
+#tableWrap .row-sized .cell-content,#tableWrap .row-sized .header-content{height:max(0px,calc(var(--row-height) - 1px));max-height:none;padding-top:var(--row-cell-padding,0px);padding-bottom:0;overflow:hidden;}
+#tableWrap .row-sized .cell-content{clip-path:inset(0 0 min(var(--table-body-clip,0px),100%) 0);}
+#tableWrap .row-sized .header-content{clip-path:inset(0 0 min(var(--table-header-clip,0px),100%) 0);}
+#tableWrap[data-row-wrap=nowrap] .cell-content,#tableWrap[data-header-wrap=nowrap] .header-content,#tableWrap[data-header-wrap=nowrap] th .name{white-space:nowrap;overflow-wrap:normal;}
+#tableWrap th .name{width:100%;max-width:100%;overflow:hidden;text-overflow:clip;}
+#tableWrap th .filterbutton,#tableWrap table.table-sized th .filterbutton{border:0;background:transparent;box-shadow:none;padding:0;width:var(--table-control-size,32px);height:var(--table-control-size,32px);color:var(--ars-color-muted);}
+#tableWrap th .filterbutton svg{width:65%;height:65%;max-width:18px;max-height:18px;}
+#tableWrap th .filterbutton:hover,#tableWrap th .name:hover{background:var(--ars-legacy-color-6);color:var(--ars-color-text);}
+#tableWrap th .filterbutton.active{background:transparent;color:var(--ars-legacy-color-13);}
+#tableWrap th .filterbutton.active svg{stroke-width:2.5;}
+#tableWrap th button:focus-visible{outline:2px solid var(--ars-color-focus);outline-offset:-2px;}
+#tableWrap th .headtools{min-width:0;overflow:hidden;}
+#tableWrap th .grip{flex:0 1 auto;min-width:0;}
+.cell-preview{position:fixed;z-index:35;width:max-content;max-width:min(450px,calc(100vw - 16px));max-height:calc(100vh - 16px);overflow:auto;overscroll-behavior:contain;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.45;padding:8px 10px;background:var(--ars-color-surface);color:var(--ars-color-text);border:1px solid var(--ars-legacy-color-26);border-radius:5px;box-shadow:0 4px 18px #24334726;}
+/* Native independent scrolling; stable width and no animated reflow of panels. */
+#graphSettingsDock .panelbody{overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scroll-behavior:auto;scrollbar-gutter:stable;overflow-anchor:none;}
+#graphSettingsDock.dock-overflow .panelbody{overscroll-behavior-y:auto;}
+#graphSettingsDock.dock-overflow{scrollbar-gutter:stable;overflow-anchor:none;}
+#graphSettingsDock>.panel{transition:none;}
+.registry-appearance-group .checkrow{align-items:center;}
+
+/* 0.1.9: full registry panels, aligned number header, clean relation controls. */
+#tableWrap .registry-header-spacer{height:var(--table-control-size,32px);}
+#tableWrap .registry-number{display:block;text-align:left;padding:var(--table-name-padding,3.2px) 0;font-weight:600;line-height:normal;}
+#registryRelations .schema-section,#registryRelations .schema-sticky{border-bottom:0;}
+#registryRelations .relation-list>.relation-rule:last-child{border-bottom:0;}
+#registryRelations .relation-remove,#registryRelations .relation-clear{border:0;box-shadow:none;}
+#registryRelations .relation-remove{background:transparent;color:var(--ars-legacy-color-22);}
+#registryRelations .relation-remove:hover:not(:disabled){background:var(--ars-legacy-color-20);}
+#registryRelations .relation-remove:focus-visible,#registryRelations .relation-clear:focus-visible{outline:2px solid var(--ars-color-focus);outline-offset:1px;}
+#registryRelations .schema-delete:hover circle,#registryRelations .schema-delete:focus-visible circle{fill:var(--ars-legacy-color-20);stroke:none;}
+
+#graphSettingsDock [data-panel=registry-actions] .content,#graphSettingsDock [data-panel=registry-columns] .content{display:flow-root;}
+
+/* 0.1.10: full-height flow, one clipped rounded scrollport, detachable settings. */
+#graphOverlays>.dock-frame>#graphSettingsDock,
+#graphOverlays>.dock-frame>#graphSettingsDock.dock-overflow{
+  flex:0 1 auto;align-self:flex-end;width:min(100%,max(300px,calc((100% - 20px)/3)));max-width:480px;
+  height:auto;max-height:100%;min-height:0;overflow-y:auto;overflow-x:hidden;
+  border:1px solid var(--ars-color-panel-border);border-radius:10px;background:var(--ars-color-surface);pointer-events:auto;
+  scrollbar-gutter:stable;overscroll-behavior:contain;overflow-anchor:none;box-shadow:0 2px 8px #24334714;
+  padding:0;isolation:isolate;
+}
+#graphOverlays>.dock-frame>#graphSettingsDock:empty{display:none;}
+#graphSettingsDock.drop-target{outline:2px solid var(--ars-color-focus);outline-offset:-2px;}
+#graphOverlays .detached-panel{
+  position:absolute;max-width:100%;max-height:calc(100% - 40px);min-width:0;
+  overflow-y:auto;overflow-x:hidden;scrollbar-gutter:stable;overscroll-behavior:contain;overflow-anchor:none;
+  border:1px solid var(--ars-color-panel-border);border-radius:10px;background:var(--ars-color-surface);pointer-events:auto;
+  box-shadow:0 5px 20px #24334726;isolation:isolate;
+}
+#graphOverlays .detached-panel[hidden],#graphOverlays .panel[hidden],#graphOverlays .panelReturn[hidden]{display:none!important;}
+#graphOverlays #graphSettingsDock>.panel,#graphOverlays .detached-panel>.detached-scroll>.panel{
+  position:relative;display:block;top:auto;left:auto;width:100%;max-width:none;min-width:0;
+  border:0;border-radius:0;overflow:visible;box-shadow:none;background:var(--ars-color-surface);transition:none;
+}
+#graphSettingsDock>.panel:not([hidden])~.panel:not([hidden]){border-top:1px solid var(--ars-color-divider);}
+#graphOverlays #graphSettingsDock>.panel>summary,#graphOverlays .detached-panel>.detached-scroll>.panel>summary{
+  position:sticky;top:0;z-index:4;border-radius:0;min-height:38px;padding:7px 8px;
+  background:var(--ars-color-panel-heading);box-shadow:0 1px 0 var(--ars-color-divider);
+}
+#graphOverlays .panel>.panelbody{height:auto;max-height:none;overflow:visible;scrollbar-gutter:auto;overscroll-behavior:auto;}
+#graphOverlays .panel:not([open])>.panelbody{display:none;}
+#graphOverlays .panel .content{display:flow-root;}
+#graphOverlays .panel[data-panel=schema] .panelbody{padding-top:0;}
+#graphOverlays .panel[data-panel=schema] .schema-sticky{top:var(--panel-header-height,40px);z-index:3;}
+#graphOverlays .panel[data-panel=schema] .relation-schema{max-height:min(280px,max(50px,calc(var(--schema-viewport-height,600px) - var(--panel-header-height,40px) - 130px)));}
+#graphOverlays .panel[data-panel=schema] .schema-section{gap:3px;}
+#graphOverlays .panel[data-panel=schema] .schema-section>small{font-size:11px;}
+#graphOverlays .panel .registry-actions{border:0;margin:0;padding:0;}
+#graphOverlays .panel #columnMenu{margin:0;max-height:none;overflow:visible;}
+#graphOverlays .panelHide,#graphOverlays .panelReturn{flex:0 0 23px;width:23px;height:26px;padding:0;border:0;background:transparent;font-size:18px;line-height:1;}
+#graphOverlays .panelHide:hover,#graphOverlays .panelReturn:hover,#graphOverlays .panelToggle:hover{background:var(--ars-color-hover);}
+#graphOverlays .panelHide:focus-visible,#graphOverlays .panelReturn:focus-visible{outline:2px solid var(--ars-color-focus);}
+#graphOverlays .panelToggle{flex:0 0 24px;width:24px;}
+#graphOverlays .panel>summary{gap:5px;}
+#graphOverlays .panel.drag-source>summary{opacity:.55;}
+.panel-drag-ghost{position:fixed;z-index:100;pointer-events:none;padding:10px 12px;border:1px solid var(--ars-color-grip);border-radius:8px;background:var(--ars-color-panel-heading);box-shadow:0 5px 18px #24334733;font-weight:600;}
+.empty-dock{padding:12px;color:var(--ars-color-muted);font-size:12px;text-align:center;}
+#graphOverlays .empty-dock[hidden]{display:none!important;}
+
+/* 0.1.15: export area selection */
+.export-region{display:grid;gap:8px;padding:8px;border:1px solid var(--ars-legacy-color-24);border-radius:6px;}
+.export-region[hidden]{display:none;}
+.export-region canvas{display:block;width:100%;height:auto;background:var(--ars-color-surface);cursor:crosshair;touch-action:none;}
+.export-region button{justify-self:start;}
+
+/* Формула початкового радіуса */
+.initial-radius-formula{font-size:16px;text-align:center;line-height:1.4;margin:4px 0 6px;font-variant-numeric:tabular-nums;}
+.initial-radius-formula strong{font-weight:600;}
+.initial-radius-control small{display:block;}
+
+/* Initial radius: wrap between complete mathematical expressions, not inside radicals. */
+.initial-radius-formula{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 4px;}
+.initial-radius-formula .radius-expression{display:inline-block;white-space:nowrap;}
+.initial-radius-formula .radius-expression[hidden]{display:none;}
+.initial-radius-formula .radius-factor{font-weight:700;}
+
+/* 0.1.22: resize only detached panels; keep the bottom grip outside the scrollport. */
+#graphOverlays .detached-panel{display:flex;flex-direction:column;overflow:hidden;scrollbar-gutter:auto;}
+#graphOverlays .detached-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-gutter:stable;overscroll-behavior:contain;overflow-anchor:none;}
+#graphOverlays .detached-resize{flex:0 0 12px;display:flex;align-items:center;justify-content:center;cursor:ns-resize;touch-action:none;user-select:none;background:var(--ars-color-panel-heading);border-top:1px solid var(--ars-color-divider);}
+#graphOverlays .detached-resize::after{content:"";width:28px;height:3px;border-radius:2px;background:var(--ars-color-grip);}
+#graphOverlays .detached-resize:hover::after,#graphOverlays .detached-resize:focus-visible::after{background:#496b90;}
+#graphOverlays .detached-resize[hidden]{display:none!important;}
+
+
+/* 0.1.23: unified rounded table shell with integrated footer pager. */
+#tablePane{position:relative;z-index:1;pointer-events:none;min-width:0;}
+#tableShell{pointer-events:auto;display:flex;flex-direction:column;min-height:0;background:var(--ars-color-surface);border:1px solid var(--ars-color-border);border-radius:16px;overflow:hidden;box-shadow:0 2px 8px #24334714;}
+#tableWrap{flex:1 1 auto;min-height:0;max-height:none;border:0;border-radius:0;background:var(--ars-color-surface);overflow:auto;overscroll-behavior:contain;align-items:flex-start;}
+#tableWrap table.table-sized{margin:auto;}
+#tablePager{flex:0 0 auto;pointer-events:auto;margin:0;padding:10px 16px;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap;background:var(--ars-legacy-color-7);border-top:1px solid var(--ars-legacy-color-23);}
+#tablePager .page-size{display:flex;align-items:center;gap:10px;margin-right:auto;font-size:12px;}
+#tablePager .page-size-label{font-weight:500;white-space:nowrap;background:transparent;}
+#tablePager select{padding:6px 10px;border-radius:7px;background:var(--ars-color-surface);}
+#tablePager .pager-nav,#tablePager .page-numbers{display:flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end;}
+#tablePager button{min-width:34px;min-height:34px;padding:4px 8px;border-radius:7px;background:transparent;}
+#tablePager #prev,#tablePager #next{font-size:20px;line-height:1;}
+#tablePager .page-numbers button{border:1px solid transparent;}
+#tablePager .page-numbers button:hover{border-color:var(--ars-color-control-border);background:var(--ars-legacy-color-1);}
+#tablePager .page-numbers button[aria-current=page]{background:var(--ars-color-accent);color:var(--ars-color-surface);}
+#tablePager .page-ellipsis{padding:0 4px;}
+#tablePager #pageInfo{background:transparent;}
+@media(max-width:620px){#tablePager{padding:8px 10px;}#tablePager .pager-nav{justify-content:flex-start;}#tablePager button{min-width:28px;min-height:30px;padding:3px 5px;}}
+
+/* 0.1.24: compact registry header and footer; controls share the title line. */
+#tableWrap th .header-content{display:flex;flex-direction:row;align-items:center;gap:3px;min-width:0;}
+#tableWrap th .header-content.registry-header{justify-content:flex-start;}
+#tableWrap .registry-number{padding:0;line-height:1.15;}
+#tableWrap th .header-content>.grip{flex:0 0 auto;line-height:1;white-space:nowrap;font-size:.9em;}
+#tableWrap th .header-content>.name{flex:1 1 0;min-width:0;width:auto;max-width:100%;padding:0;line-height:1.15;}
+#tableWrap th .header-content>.filterbutton,#tableWrap table.table-sized th .header-content>.filterbutton{flex:0 0 var(--table-control-size,18px);width:var(--table-control-size,18px);height:var(--table-control-size,18px);padding:0;}
+#tableWrap th .header-content>.filterbutton svg{width:85%;height:85%;}
+#tableWrap .row-sized th .header-content{padding-bottom:var(--row-cell-padding,0px);}
+#tablePager{padding:2px 12px;gap:4px 10px;}
+#tablePager .page-size{gap:8px;}
+#tablePager select{padding:1px 5px;min-height:22px;border-radius:5px;}
+#tablePager .pager-nav,#tablePager .page-numbers{gap:2px;}
+#tablePager button,#tablePager .page-numbers button{border:0;min-width:24px;min-height:22px;padding:1px 5px;border-radius:5px;line-height:1.15;box-shadow:none;}
+#tablePager #prev,#tablePager #next{font-size:16px;line-height:1;}
+#tablePager button:hover:not(:disabled){background:var(--ars-color-hover);}
+#tablePager .page-numbers button[aria-current=page],#tablePager .page-numbers button[aria-current=page]:hover{background:var(--ars-color-accent);color:var(--ars-color-surface);}
+#tablePager button:focus-visible{outline:2px solid var(--ars-color-focus);outline-offset:-2px;}
+@media(max-width:620px){#tablePager{padding:2px 8px;}#tablePager .pager-nav{justify-content:flex-start;}}
+/* Long labels clip at the bottom only; the full text remains available on hover. */
+#tableWrap th .header-content>.name{display:flex;align-items:flex-start;max-height:100%;text-align:left;}
+#tableWrap th .header-content>.name>span{display:block;min-width:0;max-width:100%;overflow:hidden;}
+#tableWrap th .header-content>.grip{display:grid;place-items:center;width:12px;min-width:12px;height:18px;}
+#tableWrap th .header-content>.grip svg{display:block;pointer-events:none;}
+
+/* 0.1.25: registry controls with persistent placement and a text-free sliding thumb. */
+#viewModeToggle[hidden],#tableOptionsToggle[hidden]{display:none!important;}
+#widgetToolbar.switch-in-menu{grid-template-columns:minmax(0,1fr) 0 minmax(0,1fr);column-gap:4px;}
+#tableShell{position:relative;}
+#tablePager .pager-left{display:flex;align-items:center;gap:8px;margin-right:auto;min-width:0;}
+
+
+
+.registry-location-settings{display:grid;gap:7px;margin-bottom:10px;}
+.registry-location-settings .control{display:grid;gap:4px;margin:0;}
+.registry-location-settings select{min-width:0;width:100%;}
+.registry-location-settings .registry-view-button{justify-self:start;}
+.registry-option-content .registry-actions{border:0;padding:0;margin:0;}
+
+/* 0.1.26: a single movable settings group and a single movable view switch. */
+
+
+.registry-interface-settings{margin:0 0 10px;}
+.registry-interface-settings>summary{background:transparent;padding:6px 0;font-weight:600;}
+.registry-interface-settings .registry-location-settings{margin:8px 0 0;}
+
+
+/* 0.1.27: independent registry launcher and manual close. */
+#graphOverlays .registry-launcher>.panelbody{display:none!important;}
+#graphOverlays .registry-launcher>summary .panelToggle .chevron{transform:rotate(-45deg);}
+
+
+
+
+/* 0.1.28: registry is an independent collapsible workspace, with dock-compatible controls. */
+#registryHeading{flex:0 0 auto;display:flex;align-items:center;gap:5px;min-height:38px;padding:5px 8px;background:var(--ars-color-panel-heading);border-bottom:1px solid var(--ars-legacy-color-23);color:var(--ars-color-text);}
+#registryHeading strong{flex:1;min-width:0;font-weight:600;}
+#registryHeading button{display:grid;place-items:center;flex:0 0 24px;width:24px;height:26px;padding:0;border:0;background:transparent;color:inherit;box-shadow:none;font-size:18px;line-height:1;}
+#registryHeading button:hover{background:var(--ars-color-hover);}
+#registryHeading button:focus-visible{outline:2px solid var(--ars-color-focus);outline-offset:-2px;}
+#registryCollapse .chevron{width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform 150ms ease;}
+#tableShell.registry-collapsed{width:min(100%,480px,max(300px,calc((100% - 20px)/3)));height:auto!important;min-height:0;border-radius:10px;}
+#tableShell.registry-collapsed #registryHeading{border-bottom:0;}
+#tableShell.registry-collapsed #registryCollapse .chevron{transform:rotate(-45deg);}
+#tableShell.registry-collapsed #tableWrap,#tableShell.registry-collapsed #tablePager{display:none!important;}
+#graphOverlays .panel.registry-launcher-active{display:none!important;}
+@media(prefers-reduced-motion:reduce){#registryCollapse .chevron{transition:none;}}
+
+
+/* 0.1.29: independent registry launcher and settings; header settings icon. */
+#graphOverlays .panel.registry-unavailable{display:none!important;}
+#registryHeading #tableOptionsToggle{color:var(--ars-color-accent);}
+#registryHeading #tableOptionsToggle svg{display:block;pointer-events:none;}
+#registryHeading #tableOptionsToggle.active{background:var(--ars-color-hover);}
+#tableShell.registry-collapsed #tableOptionsToggle{display:none!important;}
+
+/* 0.1.32: registry panel controls are visible only in menu-launcher mode. */
+#registryHeading button[hidden]{display:none!important;}
+
+/* 0.1.33: registry menu styling, stable dock anchor and independent cell borders. */
+/* A single shared contour at each seam. Individual cell borders move with sticky cells. */
+#tableWrap{overscroll-behavior:none;scrollbar-gutter:auto;}
+html[data-view=table],html[data-view=table] body{overscroll-behavior:none;}
+#tableWrap table.table-sized{border-collapse:separate;border-spacing:0;border:0;}
+#tableWrap table.table-sized th,#tableWrap table.table-sized td{border-top:0;border-left:0;border-right:1px solid var(--ars-color-divider);border-bottom:1px solid var(--ars-color-divider);}
+#tableWrap table.table-sized tr>:last-child{border-right:0;}
+#tableWrap table.table-sized tbody tr:last-child>td{border-bottom:0;}
+#tableWrap table.table-sized th{border-bottom-color:var(--ars-color-border);}
+#tableWrap table.table-sized th[data-column="__row__"],#tableWrap table.table-sized td[data-column="__row__"]{border-right-color:var(--ars-color-border);}
+/* An inset outline only on axes where the actual table is smaller than its scrollport. */
+#tableWrap[data-centered-x=true] table.table-sized tr>:first-child{box-shadow:inset 1px 0 var(--ars-color-border);}
+#tableWrap[data-centered-x=true] table.table-sized tr>:last-child{border-right:1px solid var(--ars-color-border);}
+#tableWrap[data-centered-y=true] table.table-sized thead th{box-shadow:inset 0 1px var(--ars-color-border);}
+#tableWrap[data-centered-x=true][data-centered-y=true] table.table-sized thead th:first-child{box-shadow:inset 1px 0 var(--ars-color-border),inset 0 1px var(--ars-color-border);}
+#tableWrap[data-centered-y=true] table.table-sized tbody tr:last-child>td{border-bottom:1px solid var(--ars-color-border);}
+#registryHeading,#tablePager{border-color:var(--ars-color-border);}
+#tablePager .page-numbers button[aria-current=page],#tablePager .page-numbers button[aria-current=page]:hover{background:transparent;color:var(--ars-color-accent);font-weight:600;}
+#tablePager select{border:0;box-shadow:none;background:transparent;padding:1px 5px;}
+#tablePager select:focus-visible{outline:2px solid var(--ars-color-focus);outline-offset:1px;}
+/* Use the same compact up/down indicator in Safari and Chromium. */
+#tablePager select{appearance:none;-webkit-appearance:none;padding-right:18px;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='14' viewBox='0 0 10 14' fill='none' stroke='%23263e58' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 5l3-3 3 3M2 9l3 3 3-3'/%3E%3C/svg%3E") no-repeat right 4px center;}
+
+/* 0.1.34: compact registry actions, right-aligned view switch, unified options. */
+#tablePager #pageSize:focus,#tablePager #pageSize:focus-visible,#tablePager #pageSize:active{outline:none;box-shadow:none;border:0;background-color:var(--ars-color-hover);}
+#tablePager #pageSize:hover{background-color:var(--ars-color-hover);}
+#widgetToolbar,#widgetToolbar.switch-in-menu{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:36px;gap:8px;}
+#toolbarLeft{grid-column:1;grid-row:1;}
+#toolbarRight{grid-column:2;grid-row:1;min-width:0;flex-wrap:nowrap;}
+@media(max-width:760px){#widgetToolbar,#widgetToolbar.switch-in-menu{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;gap:4px;}#toolbarRight{grid-column:1;grid-row:1;flex-wrap:wrap;justify-content:flex-end;}#toolbarLeft{grid-column:1;grid-row:2;justify-content:flex-start;}}
+#registryHeading strong{flex:0 1 auto;white-space:nowrap;}
+#registryHeading .registry-header-actions{display:flex;align-items:center;gap:3px;margin-right:auto;}
+#registryHeading .registry-header-actions button{color:var(--ars-color-muted);border:0;background:transparent;box-shadow:none;}
+#registryHeading .registry-header-actions button:hover,#registryHeading .registry-header-actions button:focus-visible{background:var(--ars-color-hover);color:var(--ars-color-accent);outline:none;}
+#registryHeading .registry-header-actions svg{display:block;pointer-events:none;}
+#tableShell.registry-collapsed .registry-header-actions{display:flex;}
+#tableShell.registry-collapsed #registryHeading strong{flex:0 1 auto;}
+#tableShell.registry-collapsed #registryHeading{flex-wrap:wrap;}
+.registry-column-settings #columnMenu{margin:8px 0 0;max-height:none;overflow:visible;}
+#graphOverlays .registry-column-settings #columnMenu{margin:8px 0 0;}
+
+.registry-subsection{margin:0 0 12px;}
+.registry-subsection>summary{background:var(--ars-color-panel-heading);padding:10px;font-weight:600;border:0;border-radius:0;box-shadow:none;}
+.registry-cell-settings .registry-appearance-group,.registry-cell-settings>small{margin-top:10px;display:block;}
+.registry-cell-settings .table-height-controls{margin-top:6px;}
+.registry-cell-settings .height-mode{display:block;margin-top:4px;}
+.registry-cell-settings .checkrow{margin-top:10px;}
+
+/* 0.1.35: visible release diagnostic, without changing interface preferences. */
+:root{--ars-build-version:"0.2.9.19";}
+#arsBuildVersion{font-size:10px;color:var(--ars-color-muted);font-weight:400;white-space:nowrap;flex:none;pointer-events:auto;order:3;margin-left:4px;}
+#arsBuildVersion[data-ready=false]{color:var(--ars-legacy-color-16);}
+
+/* 0.1.37: accessible, clickable build diagnostic. */
+#arsBuildDiagnostic{position:relative;order:3;flex:none;pointer-events:auto;}
+#toolbarSurface #arsBuildVersion{font:400 10px system-ui,sans-serif;color:var(--ars-color-muted);border:0;background:transparent;padding:3px 4px;margin:0;box-shadow:none;cursor:pointer;white-space:nowrap;}
+#toolbarSurface #arsBuildVersion[data-ready=false]{color:var(--ars-legacy-color-16);}
+#toolbarSurface #arsBuildVersion:hover,#toolbarSurface #arsBuildVersion:focus-visible{background:var(--ars-color-hover);}
+#arsBuildDetails{position:absolute;top:100%;left:0;z-index:10;width:max-content;max-width:min(280px,calc(100vw - 32px));white-space:pre-line;pointer-events:auto;background:var(--ars-color-surface);border:1px solid var(--ars-color-border);border-radius:6px;box-shadow:0 4px 16px #24334726;padding:10px;font:12px/1.5 system-ui,sans-serif;color:var(--ars-color-text);}
+#arsBuildDetails[hidden]{display:none!important;}
+
+/* 0.1.39: one compact slash-separated view control, matching transport. */
+#toolbarRight #viewModeToggle{display:inline-flex;align-items:center;justify-content:center;flex:none;width:50px;height:32px;padding:4px 3px;background:var(--ars-color-surface);color:var(--ars-color-accent);}
+#viewModeToggle .view-mode-icon{display:block;flex:none;pointer-events:none;}
+#viewModeToggle .view-mode-graph,#viewModeToggle .view-mode-table{color:var(--ars-color-inactive);transition:color 150ms ease;}
+#viewModeToggle[data-current=graph] .view-mode-graph,#viewModeToggle[data-current=table] .view-mode-table{color:var(--ars-color-accent);}
+#viewModeToggle .view-mode-slash{color:var(--ars-color-icon-muted);}
+#viewModeToggle:focus-visible{outline:2px solid var(--ars-color-focus);outline-offset:2px;}
+@media(prefers-reduced-motion:reduce){#viewModeToggle .view-mode-graph,#viewModeToggle .view-mode-table{transition:none;}}
+
+
+/* 0.1.42: six-tooth settings icons and collapsed registry subsections. */
+#registryHeading{flex-wrap:wrap;gap:4px 10px;min-height:38px;}
+#registryHeading .registry-identity{display:flex;align-items:center;gap:5px;flex-wrap:wrap;min-width:0;}
+#registryHeading .registry-header-actions{margin-right:0;}
+#registryHeading .registry-header-actions svg,#registryHeading #tableOptionsToggle svg{width:17px;height:17px;}
+#registryHeading #matrixStats{background:transparent;border-radius:0;border-left:1px solid var(--ars-color-border);padding:0 0 0 7px;margin-left:2px;color:var(--ars-color-muted);font-size:12px;font-weight:400;}
+#registryHeading #tablePager{display:flex;flex:0 1 auto;margin:0 0 0 auto;min-width:0;padding:0;border:0;gap:4px 8px;background:transparent;justify-content:flex-end;align-items:center;}
+#registryHeading #tablePager .pager-left,#registryHeading #tablePager .page-size{margin:0;gap:5px;}
+#registryHeading #tablePager .pager-nav,#registryHeading #tablePager .page-numbers{min-width:0;gap:2px;justify-content:flex-end;}
+#registryHeading #tablePager button{display:grid;place-items:center;width:auto;height:24px;min-width:22px;min-height:24px;flex:0 0 auto;padding:1px 4px;font-size:12px;color:var(--ars-color-text);}
+#registryHeading #tablePager #prev,#registryHeading #tablePager #next{font-size:17px;}
+#registryHeading #tablePager .page-size-label,#registryHeading #pageInfo{background:transparent;}
+#registryHeading #tablePager .page-numbers button[aria-current=page]{color:var(--ars-color-accent);font-weight:600;}
+#registryHeading .registry-panel-controls{display:flex;flex:0 0 auto;gap:3px;align-items:center;margin-left:0;}
+#registryHeading .registry-panel-controls[hidden]{display:none!important;}
+#tableShell.registry-collapsed #registryHeading #tablePager{display:none!important;}
+#tableShell.registry-collapsed #registryHeading .registry-identity{flex:1 1 auto;}
+@media(max-width:620px){#registryHeading #tablePager{max-width:100%;}#registryHeading #tablePager .pager-nav{flex-wrap:wrap;}#registryHeading #matrixStats{font-size:11px;}}
+
+/* 0.1.45: registry options can be shown only in the menu or in the table. */
+
+
+/* 0.1.49: registry options use the same detachable panel and overlay as the shared dock. */
+#graphOverlays .registry-settings-dock{box-shadow:0 2px 8px #24334714;}
+.registry-option-content>.panel-section:last-child{margin-bottom:0;}
+
+/* 0.1.51: movable shared dock, reserved registry header and movable color sections. */
+#graphOverlays>.dock-frame{position:absolute;display:flex;flex-direction:column;width:min(100%,max(300px,calc((100% - 20px)/3)));max-width:480px;max-height:100%;border:1px solid var(--ars-color-grip);border-radius:10px;background:var(--ars-color-surface);pointer-events:auto;box-shadow:0 2px 8px #24334714;}
+#graphOverlays>.dock-frame[hidden]{display:none!important;}
+#graphOverlays>.dock-frame>#graphSettingsDock{position:relative;width:100%;min-width:0;max-width:none;flex:1 1 auto;min-height:0;max-height:none;overflow:auto;pointer-events:auto;scrollbar-gutter:stable;border:0;border-radius:8px;box-shadow:none;background:var(--ars-color-surface);margin:0;overscroll-behavior:contain;isolation:isolate;}
+.dock-drag-rail{position:relative;flex:0 0 5px;background:var(--ars-color-grip);cursor:grab;touch-action:none;border-radius:8px 8px 0 0;}
+.dock-drag-rail:has(.dock-return:not([hidden])){flex-basis:20px;}
+.dock-bottom-rail{border-radius:0 0 8px 8px;}
+.dock-frame.dock-dragging{border-color:var(--ars-color-accent);}
+.dock-frame.dock-dragging>.dock-drag-rail,.dock-drag-rail:hover{background:var(--ars-color-accent);cursor:grabbing;}
+.dock-return{position:absolute;right:5px;top:0;height:20px;line-height:1;padding:0 5px;border:0;border-radius:2px;background:var(--ars-color-surface);color:var(--ars-color-accent);}
+.dock-return[hidden]{display:none!important;}
+.section-grip{color:var(--ars-color-grip);cursor:grab;touch-action:none;user-select:none;flex:none;font-size:13px;margin-right:3px;}
+[data-color-section]>summary{justify-content:flex-start;}
+[data-color-section]>summary::after{margin-left:auto;}
+.section-drop-target>summary{outline:2px solid var(--ars-color-focus);outline-offset:-2px;}
+.relation-color-section>summary{background:var(--ars-color-panel-heading);padding:10px;font-weight:600;}
+
+.dock-side-rail{position:absolute;top:5px;bottom:5px;width:3px;cursor:grab;touch-action:none;z-index:5;}
+.dock-left-rail{left:-1px;}
+.dock-right-rail{right:-1px;}
+.dock-side-rail:hover,.dock-dragging>.dock-side-rail{background:var(--ars-color-accent);}
+
+/* 0.1.55 — full workspace, without changing graph rendering settings. */
+#fullscreenToggle{display:grid;place-items:center;flex:0 0 32px;width:32px;height:32px;padding:4px;color:var(--ars-color-accent);background:var(--ars-color-surface);}
+#fullscreenToggle svg{display:block;pointer-events:none;}
+#fullscreenToggle .fullscreen-exit,#fullscreenToggle[aria-pressed=true] .fullscreen-enter{display:none;}
+#fullscreenToggle[aria-pressed=true] .fullscreen-exit{display:block;}
+#fullscreenFallback{position:fixed;z-index:8;top:8px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 24px);padding:8px;background:var(--ars-color-surface);border:1px solid var(--ars-color-border);border-radius:5px;box-shadow:0 2px 8px #24334726;pointer-events:auto;}
+#fullscreenFallback[hidden]{display:none;}
+#fullscreenFallback a{color:var(--ars-color-accent);}
+html:fullscreen{background:var(--ars-color-surface);width:100%;height:100%;}
+html:-webkit-full-screen{background:var(--ars-color-surface);width:100%;height:100%;}
+@media(max-width:760px){
+ #widgetToolbar,#widgetToolbar.switch-in-menu{grid-template-rows:auto auto;grid-template-columns:minmax(0,1fr);}
+ #toolbarRight{grid-column:1;grid-row:1;flex-wrap:wrap;}
+ #toolbarLeft{grid-column:1;grid-row:2;min-width:0;}
+ #toolbarLeft #graphStats{white-space:normal;overflow-wrap:anywhere;}
+ #registryHeading .registry-identity{max-width:100%;}
+ #registryHeading #tablePager{justify-content:flex-start;margin-left:0;}
+ #registryHeading #tablePager .pager-nav{max-width:100%;}
+ #graphOverlays .panel .control{flex-wrap:wrap;}
+ #graphOverlays .panel .control select{max-width:100%;min-width:0;}
+ #graphOverlays .panel .control>span{overflow-wrap:anywhere;min-width:0;}
+ .export-dialog,.schema-dialog{max-width:calc(100vw - 16px);max-height:calc(100dvh - 16px);}
+}
+@media(max-width:380px){
+ #toolbarRight,#graphTools{gap:4px;}
+ #toolbarRight{justify-content:flex-end;}
+ #graphOverlays>.dock-frame{width:min(100%,330px);}
+ #registryHeading #tablePager .pager-nav{flex-wrap:wrap;}
+}
+@media(pointer:coarse){
+ #toolbarRight button,#toolbarRight #viewModeToggle,#toolbarRight #settingsToggle,#toolbarRight #fullscreenToggle,#graphTools button{min-height:40px;min-width:40px;}
+ #registryHeading button:not([hidden]){min-width:32px;min-height:32px;}
+ #graphOverlays .panel>summary{min-height:44px;touch-action:none;}
+ #graphOverlays .panel>summary button{min-width:32px;min-height:32px;}
+ .dock-drag-rail{flex-basis:12px;}
+ .dock-side-rail{width:8px;}
+ .section-grip{min-width:24px;min-height:28px;display:inline-grid;place-items:center;}
+ #graphOverlays .detached-resize{flex-basis:20px;}
+}
+
+/* 0.2.1: independent panel geometry and a true source-table slice. */
+#graphOverlays>.dock-frame{width:min(100%,480px,max(300px,calc((100% - 20px)/3)));max-width:100%;overflow:hidden;min-height:0;}
+#graphOverlays>.dock-frame>#graphSettingsDock{flex:1 1 auto;min-height:0;overflow:auto;align-self:stretch;}
+.dock-drag-rail,.dock-drag-rail:has(.dock-return:not([hidden])){flex:0 0 26px;background:var(--ars-color-panel-heading);border-bottom:1px solid var(--ars-color-divider);}
+.dock-drag-rail::before{content:"";position:absolute;left:50%;top:50%;width:28px;height:3px;border-radius:2px;background:var(--ars-color-grip);transform:translate(-50%,-50%);}
+.dock-frame.dock-dragging>.dock-drag-rail,.dock-drag-rail:hover{background:var(--ars-color-hover);}
+#graphOverlays .dock-return{position:absolute;right:5px;top:0;width:23px;height:26px;padding:0;border:0;background:transparent;border-radius:0;color:inherit;font-size:18px;line-height:1;}
+#graphOverlays .dock-return:hover{background:var(--ars-color-hover);}
+.dock-side-rail{top:26px;bottom:12px;}
+.ars-resize-handle{display:flex;align-items:center;justify-content:center;touch-action:none;user-select:none;-webkit-user-select:none;background:var(--ars-color-panel-heading);color:var(--ars-color-grip);cursor:ns-resize;}
+.ars-resize-y{flex:0 0 14px;border-top:1px solid var(--ars-color-divider);}
+.ars-resize-y::after{content:"";width:28px;height:3px;border-radius:2px;background:currentColor;}
+.ars-resize-xy{position:absolute;bottom:0;right:0;width:20px;height:20px;background:transparent;cursor:nwse-resize;z-index:6;}
+.ars-resize-xy::after{content:"";width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;}
+.ars-resize-handle:hover,.ars-resize-handle:focus-visible{color:var(--ars-color-accent);}
+#tablePane{width:100%;}
+#tableShell{max-width:100%;}
+#tableShell.registry-collapsed{width:min(100%,480px,max(300px,calc((100% - 20px)/3)))!important;}
+#tableShell.registry-collapsed>.ars-resize-handle{display:none;}
+#graphOverlays>#bibliography{position:absolute;left:0;bottom:0;display:flex;flex-direction:column;max-height:100%;max-width:100%;min-width:0;min-height:0;padding:0;margin:0;overflow:hidden;border:1px solid var(--ars-color-border);border-radius:10px;background:var(--ars-color-surface);box-shadow:0 2px 8px #24334714;}
+#bibliography>.ars-resize-y{border-top:0;border-bottom:1px solid var(--ars-color-divider);}
+#bibliography>.ars-resize-xy{bottom:auto;top:0;cursor:nesw-resize;}
+#bibliography>.ars-resize-xy::after{border-bottom:0;border-top:2px solid currentColor;}
+.bibliography-heading{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;flex:none;padding:6px 10px;background:var(--ars-color-panel-heading);border-bottom:1px solid var(--ars-color-divider);font-size:12px;overflow-wrap:anywhere;}
+.bibliography-info{color:var(--ars-color-muted);}
+.bibliography-nav{display:flex;align-items:center;gap:5px;margin-left:auto;}
+.bibliography-nav[hidden]{display:none!important;}
+.bibliography-nav button{padding:2px 8px;}
+.bibliography-scroll{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;}
+.bibliography-table{table-layout:fixed;border-collapse:separate;border-spacing:0;}
+.bibliography-table th,.bibliography-table td{min-width:0;max-width:none;width:auto;white-space:pre-wrap;padding:5px 6px;vertical-align:top;}
+.bibliography-table th{position:sticky;top:0;z-index:1;background:var(--ars-color-panel-heading);font-weight:600;}
+.bibliography-table td strong{font-weight:750;}
+@media(pointer:coarse){.ars-resize-y{flex-basis:22px;}.ars-resize-xy{width:28px;height:28px;}}
+
+@media(max-width:480px){#graphOverlays>.dock-frame{width:min(100%,330px);}}
+#graphOverlays .dock-return{font-weight:600;}
+.dock-frame.dock-dragging>.dock-drag-rail::before,.dock-frame.dock-dragging>.ars-resize-y::after{background:var(--ars-color-accent);}
+
+/* 0.2.2: floating graph search, independent of registry and dock. */
+#graphTools #graphSearchToggle{width:32px;padding:4px;display:grid;place-items:center;flex:none;}
+#graphSearchPanel{position:absolute;z-index:30;width:min(440px,100%);max-width:100%;padding:6px 8px;background:var(--ars-color-surface);border:1px solid var(--ars-color-border);border-radius:7px;box-shadow:0 2px 8px #24334714;pointer-events:auto;}
+#graphSearchPanel[hidden]{display:none!important;}
+.graph-search-row{display:flex;align-items:center;gap:4px;min-width:0;}
+.graph-search-row input{flex:1;min-width:0;width:100%;padding:5px 7px;border:1px solid var(--ars-color-control-border);border-radius:5px;color:inherit;background:var(--ars-color-surface);}
+.graph-search-row output{flex:none;font-size:12px;font-variant-numeric:tabular-nums;color:var(--ars-color-muted);white-space:nowrap;}
+.graph-search-row button{display:grid;place-items:center;flex:none;width:26px;height:28px;padding:0;background:transparent;border:0;border-radius:3px;color:var(--ars-color-accent);}
+.graph-search-row button:hover:not(:disabled){background:var(--ars-color-hover);}
+.graph-search-row .graph-search-grip{width:20px;color:var(--ars-color-grip);font-size:17px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;}
+.graph-search-row .graph-search-grip:active{cursor:grabbing;}
+.search-chevron{width:8px;height:8px;border-right:1.7px solid currentColor;border-bottom:1.7px solid currentColor;transform:translateY(-2px) rotate(45deg);}
+.search-chevron.up{transform:translateY(2px) rotate(225deg);}
+.graph-search-result{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:3px 0 0 24px;font-size:11px;}
+
+#graphTools #graphSearchToggle[hidden]{display:none!important;}
+
+/* 0.2.3: research walk controls; use the same visual language as graph search. */
+#graphTools #graphExplorerToggle{width:32px;padding:4px;display:grid;place-items:center;flex:none;}
+#graphTools #graphExplorerToggle[hidden],#graphExplorerPanel[hidden],.explorer-history[hidden]{display:none!important;}
+#graphExplorerPanel{position:absolute;z-index:30;width:min(360px,100%);max-width:100%;max-height:100%;overflow:auto;padding:6px 8px;background:var(--ars-color-surface);border:1px solid var(--ars-color-border);border-radius:7px;box-shadow:0 2px 8px #24334714;pointer-events:auto;}
+.explorer-heading,.explorer-memory,.explorer-actions{display:flex;align-items:center;gap:8px;min-width:0;}
+.explorer-heading strong{flex:1;font-size:13px;}
+.explorer-heading button,.explorer-actions button{background:transparent;border:0;color:var(--ars-color-accent);border-radius:3px;padding:4px 6px;}
+.explorer-heading button:hover,.explorer-actions button:hover:not(:disabled){background:var(--ars-color-hover);}
+.explorer-heading .explorer-grip{color:var(--ars-color-grip);font-size:17px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;}
+.explorer-memory{margin:5px 4px;font-size:12px;}
+.explorer-memory input{min-width:0;flex:1;accent-color:var(--ars-color-accent);}
+.explorer-memory output{min-width:28px;text-align:right;font-variant-numeric:tabular-nums;}
+.explorer-status{display:block;margin:4px;font-size:11px;color:var(--ars-color-muted);}
+.explorer-history{overflow-x:auto;white-space:nowrap;padding:5px 4px;font-size:12px;background:var(--ars-color-panel-heading);border-radius:4px;}
+.explorer-actions{justify-content:flex-end;font-size:12px;}
+
+.explorer-scale{flex:1;min-width:0;display:flex;flex-direction:column;}
+.explorer-scale input{width:100%;margin:0;}
+.explorer-ticks{display:flex;justify-content:space-between;font-size:10px;color:var(--ars-color-muted);padding:0 2px;}
+
+/* 0.2.5: dynamic chronological construction and continuous centering. */
+#graphTools #graphTemporalToggle{width:32px;padding:4px;display:grid;place-items:center;flex:none;}
+#graphTools #graphTemporalToggle[hidden],#graphTemporalPanel[hidden],.temporal-from[hidden]{display:none!important;}
+#graphTools #fit.active{background:var(--ars-color-panel-header);box-shadow:inset 0 0 0 1px var(--ars-color-accent);color:var(--ars-color-accent);}
+#graphTemporalPanel{position:absolute;z-index:30;width:min(420px,100%);max-width:100%;max-height:100%;overflow:auto;padding:6px 8px;background:var(--ars-color-surface);border:1px solid var(--ars-color-border);border-radius:7px;box-shadow:0 2px 8px #24334714;pointer-events:auto;}
+.temporal-heading,.temporal-field,.temporal-yearline,.temporal-slider,.temporal-actions{display:flex;align-items:center;gap:8px;min-width:0;margin:3px 0;}
+.temporal-heading strong{flex:1;font-size:13px;}
+.temporal-heading button,.temporal-actions button{background:transparent;border:0;color:var(--ars-color-accent);border-radius:3px;padding:4px 6px;}
+.temporal-heading button:hover,.temporal-actions button:hover:not(:disabled){background:var(--ars-color-hover);}
+.temporal-heading .temporal-grip{color:var(--ars-color-grip);font-size:17px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;}
+.temporal-field{font-size:12px;}.temporal-field span{flex:0 0 65px;}.temporal-field select{flex:1;min-width:0;max-width:100%;}
+.temporal-yearline output{margin-left:auto;font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;}.temporal-bounds{font-size:11px;color:var(--ars-color-muted);}
+.temporal-slider{font-size:12px;}.temporal-slider span{min-width:22px;}.temporal-slider input{min-width:0;flex:1;accent-color:var(--ars-color-accent);}
+.temporal-actions{flex-wrap:wrap;}.temporal-actions button{display:grid;place-items:center;min-width:28px;}.temporal-actions label{margin-left:auto;font-size:11px;display:flex;align-items:center;gap:5px;}
+.temporal-stats,.temporal-coverage,.temporal-note{display:block;margin:4px 0;font-size:11px;color:var(--ars-color-muted);}
+
+/* Source correspondence is a presentation state, independent of filters. */
+#recordFocusStatus{display:inline-flex;align-items:center;gap:5px;max-width:100%;font-size:12px;color:var(--ars-color-accent);white-space:normal;overflow-wrap:anywhere;}
+#recordFocusStatus[hidden]{display:none!important;}
+#recordFocusClear{border:0;box-shadow:none;padding:1px 6px;background:transparent;color:inherit;font-size:16px;cursor:pointer;}
+#tableWrap td[data-column],.bibliography-table td[data-column]{cursor:pointer;}
+#tableWrap .resize-col td[data-column]{cursor:col-resize;}#tableWrap .resize-row td[data-column]{cursor:row-resize;}
+#tableWrap tr.record-selected-row td,.bibliography-table tr.record-selected-row td{background:var(--ars-legacy-color-8);}
+#tableWrap tr.source-linked-row td:first-child,.bibliography-table tr.source-linked-row td:first-child{font-weight:700;box-shadow:inset 3px 0 #6489ad;}
+#tableWrap td.source-linked-cell,.bibliography-table td.source-linked-cell{background:var(--ars-legacy-color-9);}
+#tableWrap td.record-selected-cell,.bibliography-table td.record-selected-cell{background:var(--ars-legacy-color-10);box-shadow:inset 0 0 0 1px #6489ad;}
+#tableWrap tr.record-missing-row td:first-child,#tableWrap td.record-missing-cell,.bibliography-table td.record-missing-cell{background:var(--ars-legacy-color-11);box-shadow:inset 0 0 0 1px #aaa49a;}
+#tableWrap td:focus-visible,.bibliography-table td:focus-visible{outline:2px solid var(--ars-color-focus);outline-offset:-2px;}
+.bibliography-heading .source-open-registry{font-size:12px;padding:2px 7px;}
+
+#registrySourceInfo{font-size:12px;color:var(--ars-color-accent);overflow-wrap:anywhere;}
+#registrySourceInfo[hidden]{display:none!important;}
+#recordFocusView{font-size:12px;padding:2px 5px;white-space:nowrap;}
+html[data-view=graph] #recordFocusView{display:none!important;}
+
+/* 0.2.9 — floating workspace: geometry belongs to individual panels. */
+:root{--ars-build-version:"0.2.9.19";}
+#graphOverlays{position:fixed;inset:0;max-height:none;z-index:7;overflow:hidden;display:block;pointer-events:none;}
+#graphOverlays>#tablePane{display:contents;}
+#graphOverlays>#tablePane[hidden]{display:none!important;}
+#graphOverlays #tableShell{position:absolute;max-width:none;min-width:0;max-height:none;pointer-events:auto;margin:0;}
+#graphOverlays #tableShell.registry-collapsed{width:var(--floating-collapsed-width,auto)!important;max-width:none;}
+#graphOverlays>.dock-frame,#graphOverlays .detached-panel,#graphOverlays>#bibliography,#graphSearchPanel,#graphExplorerPanel,#graphTemporalPanel{max-width:none;min-width:0;min-height:0;pointer-events:auto;}
+#graphOverlays>.dock-frame>.dock-drag-rail,#graphOverlays>.dock-frame>.dock-drag-rail:has(.dock-return:not([hidden])){flex:0 0 26px;background:var(--ars-color-surface);border:0;}
+.dock-drag-rail::before{display:none!important;}
+.dock-drag-rail:hover{background:var(--ars-color-surface)!important;}
+.ars-floating [data-floating-drag],.section-drag-surface,#graphOverlays .panel>summary{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;}
+.ars-floating [data-floating-drag] :is(button,input,select,textarea,a){cursor:auto;}
+.ars-floating [data-floating-drag] button{cursor:pointer;}
+.ars-floating[data-float-cursor="grab"],.ars-floating[data-float-cursor="grab"] *{cursor:grab!important;}
+.ars-floating[data-float-cursor="grabbing"],.ars-floating[data-float-cursor="grabbing"] *{cursor:grabbing!important;}
+.ars-floating[data-float-cursor="ns-resize"],.ars-floating[data-float-cursor="ns-resize"] *{cursor:ns-resize!important;}
+.ars-floating[data-float-cursor="ew-resize"],.ars-floating[data-float-cursor="ew-resize"] *{cursor:ew-resize!important;}
+.ars-floating[data-float-cursor="nwse-resize"],.ars-floating[data-float-cursor="nwse-resize"] *{cursor:nwse-resize!important;}
+.ars-floating[data-float-cursor="nesw-resize"],.ars-floating[data-float-cursor="nesw-resize"] *{cursor:nesw-resize!important;}
+.ars-floating[data-parked="true"],.ars-floating[data-parked="true"] *{cursor:grab!important;}
+.ars-floating[data-parked="true"]{overflow:hidden!important;}
+.graph-search-result{padding:3px 0 0;min-height:16px;}
+#graphTools :is(#graphSearchToggle,#graphExplorerToggle,#graphTemporalToggle) svg{width:22px;height:22px;}
+#graphOverlays .ars-floating [data-floating-drag]:focus-visible{outline:2px solid var(--ars-color-focus);outline-offset:-2px;}
+
+#graphOverlays .dock-drag-rail{padding:5px 30px 5px 10px;font-size:12px;font-weight:600;line-height:16px;}
+.ars-floating[data-parked=true]>*{pointer-events:none;}
+.ars-floating[data-parked=true]{touch-action:none;}
+html[data-view=table],html[data-view=table] body{overflow:hidden;scrollbar-gutter:auto;}
+
+html[data-view=graph]{scrollbar-gutter:auto;}
+
+#tableWrap th .header-content>.grip svg{visibility:hidden;}
+#tableWrap th .header-content>.grip{cursor:grab;}
+
+#tableWrap th .column-drag-surface{cursor:grab;touch-action:none;}
+#tableWrap th .column-drag-surface:active{cursor:grabbing;}
+
+/* 0.2.9.2 — theme, larger toolbar glyphs and shortest-path panel. */
+:root{--ars-legacy-color-1:#edf1f5;--ars-legacy-color-2:#f4f7fa;--ars-legacy-color-3:#f6f9fc;--ars-legacy-color-4:#e1ebf3;--ars-legacy-color-5:#e8f0f8;--ars-legacy-color-6:#e2eaf2;--ars-legacy-color-7:#f8fafc;--ars-legacy-color-8:#e1edf8;--ars-legacy-color-9:#edf3fa;--ars-legacy-color-10:#d3e6f9;--ars-legacy-color-11:#f0eee9;--ars-legacy-color-12:#dcebf9;--ars-legacy-color-13:#194c80;--ars-legacy-color-14:#64758a;--ars-legacy-color-15:#a0aab5;--ars-legacy-color-16:#a13c27;--ars-legacy-color-17:#EDF7D8;--ars-legacy-color-18:#E0F0BA;--ars-legacy-color-19:#476B12;--ars-legacy-color-20:#FCE8ED;--ars-legacy-color-21:#F8D7E1;--ars-legacy-color-22:#B64766;--ars-legacy-color-23:#d8e1ea;--ars-legacy-color-24:#c8d2de;--ars-legacy-color-25:#dce2e7;--ars-legacy-color-26:#abb9c8;--ars-legacy-color-27:#c9d2dc;}
+:root[data-ars-theme="dark"]{
+ color-scheme:dark;
+ --ars-color-surface:#171e27;--ars-color-text:#e4edf7;--ars-color-accent:#a9c9eb;
+ --ars-color-muted:#a5b6c8;--ars-color-icon-muted:#8fa3b8;--ars-color-inactive:#738397;
+ --ars-color-border:#47586a;--ars-color-control-border:#47586a;--ars-color-panel-border:#394654;
+ --ars-color-divider:#303d4b;--ars-color-panel-heading:#232d39;--ars-color-hover:#344254;
+ --ars-color-focus:#83b6ef;--ars-color-error:#f5a5b7;--ars-color-grip:#788ea4;
+ --ars-color-panel-header:#344254;
+ --ars-legacy-color-1:#2b3542;--ars-legacy-color-2:#29333f;--ars-legacy-color-3:#2a3440;--ars-legacy-color-4:#344457;--ars-legacy-color-5:#30435a;--ars-legacy-color-6:#344254;--ars-legacy-color-7:#1e2731;--ars-legacy-color-8:#30475c;--ars-legacy-color-9:#26384a;--ars-legacy-color-10:#3b526b;--ars-legacy-color-11:#433e34;--ars-legacy-color-12:#30475c;--ars-legacy-color-13:#9dc8f6;--ars-legacy-color-14:#a5b6c8;--ars-legacy-color-15:#738397;--ars-legacy-color-16:#ffad91;--ars-legacy-color-17:#303c25;--ars-legacy-color-18:#39482b;--ars-legacy-color-19:#c3e18e;--ars-legacy-color-20:#432b38;--ars-legacy-color-21:#503240;--ars-legacy-color-22:#f5a5b7;--ars-legacy-color-23:#394654;--ars-legacy-color-24:#47586a;--ars-legacy-color-25:#394654;--ars-legacy-color-26:#47586a;--ars-legacy-color-27:#47586a;
+ background:var(--ars-color-surface);
+}
+:root[data-ars-theme="dark"] body{background:var(--ars-color-surface);}
+:root[data-ars-theme="dark"] :is(input:not([type=color]):not([type=range]):not([type=checkbox]):not([type=radio]),textarea){background-color:var(--ars-color-surface);color:var(--ars-color-text);border-color:var(--ars-color-control-border);}
+:root[data-ars-theme="dark"] #tablePager select{background-image:none;appearance:auto;}
+#toolbarSurface #settingsToggle{padding:1px;}
+#toolbarSurface #settingsToggle .settings-gear{width:23px;height:23px;max-width:none;}
+#graphTools #graphExplorerToggle{padding:1px;}
+#graphTools #graphExplorerToggle svg{width:28px;height:28px;max-width:none;}
+#themeToggle,#graphTools #graphPathToggle{display:grid;place-items:center;flex:0 0 32px;width:32px;height:32px;padding:3px;color:var(--ars-color-accent);}
+#themeToggle svg,#graphPathToggle svg{display:block;pointer-events:none;}
+#themeToggle .theme-sun,:root[data-ars-theme="dark"] #themeToggle .theme-moon{display:none;}
+:root[data-ars-theme="dark"] #themeToggle .theme-sun{display:inline;}
+#graphPathPanel[hidden],#graphPathToggle[hidden]{display:none!important;}
+#graphPathPanel{position:absolute;z-index:30;width:min(430px,100%);min-width:0;min-height:0;overflow:auto;padding:0;background:var(--ars-color-surface);border:1px solid var(--ars-color-border);border-radius:7px;box-shadow:0 2px 8px #0002;pointer-events:auto;}
+.paths-heading{display:flex;align-items:center;gap:8px;padding:6px 8px;border-bottom:1px solid var(--ars-color-divider);background:var(--ars-color-panel-heading);}
+
+.paths-body{display:grid;gap:8px;padding:9px;}.paths-body label{display:grid;gap:4px;font-size:12px;}.paths-body :is(input[type=search],select){width:100%;min-width:0;padding:5px 7px;background:var(--ars-color-surface);color:var(--ars-color-text);border:1px solid var(--ars-color-control-border);border-radius:5px;}
+.paths-actions{display:flex;gap:5px;}.paths-actions button:first-child{flex:1;}.paths-body output{font-size:12px;font-weight:600;}.paths-body ol{margin:0;padding-left:25px;max-height:220px;overflow:auto;}.paths-body ol:empty{display:none;}.paths-body li button{border:0;text-align:left;padding:3px;background:transparent;color:var(--ars-color-accent);overflow-wrap:anywhere;max-width:100%;}.paths-body li button:hover{background:var(--ars-color-hover);}
+@media(max-width:480px){#graphTools{flex-wrap:wrap;flex:0 1 auto;}#toolbarRight{min-width:0;}}
+
+#graphTools #graphPathToggle.active{background:var(--ars-color-accent);color:var(--ars-color-surface);}
+
+/* 0.2.9.3 — independent schema vertices and scrollable diagram. */
+#registryRelations .schema-viewport{max-height:min(280px,max(90px,calc(var(--schema-viewport-height,600px) - 175px)));overflow:auto;min-width:0;overscroll-behavior:contain;}
+#graphOverlays [data-panel=schema] #registryRelations .schema-viewport .relation-schema{max-height:none;width:100%;height:auto;}
+.schema-node-delete{cursor:pointer;outline:none;}
+.schema-node-delete:hover circle,.schema-node-delete:focus-visible circle{fill:var(--ars-legacy-color-20);stroke-width:2.5;}
+.schema-restore{min-width:0;max-width:100%;flex:1 1 100px;color:var(--ars-color-text);background:var(--ars-color-surface);border:1px solid var(--ars-color-control-border);border-radius:4px;padding:4px;}
+
+/* 0.2.9.4: the diagram is the primary relation editor. Keep the list in normal flow. */
+#registryRelations .schema-sticky,#graphOverlays .panel[data-panel=schema] .schema-sticky,#graphSettingsDock [data-panel=schema] .schema-sticky{position:static;z-index:auto;top:auto;padding:0;background:transparent;}
+.schema-workspace,.schema-section,.relation-details,.rule-editor,.relation-list{min-width:0;max-width:100%;}
+.schema-view-tools{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;}
+.schema-expand{font-size:12px;white-space:nowrap;}
+.schema-workspace .schema-viewport{max-height:300px;overflow:auto;min-width:0;overscroll-behavior:contain;border:1px solid var(--ars-color-divider);border-radius:5px;scrollbar-gutter:stable;}
+#registryRelations .schema-viewport{max-height:min(300px,max(110px,calc(var(--schema-viewport-height,600px) - 175px)));}
+.schema-workspace .schema-viewport .relation-schema,#registryRelations .schema-viewport .relation-schema,#graphSettingsDock [data-panel=schema] .schema-viewport .relation-schema,#graphOverlays .panel[data-panel=schema] .schema-viewport .relation-schema{width:100%;min-width:480px;height:auto;max-height:none;touch-action:pan-x pan-y;}
+.schema-node .schema-move,.schema-node .schema-connect,.schema-node .schema-node-delete,.schema-node .schema-proximity{touch-action:none;}
+.schema-node .schema-connect,.schema-node .schema-node-delete{opacity:0;pointer-events:none;}
+.schema-node:hover .schema-connect,.schema-node:hover .schema-node-delete,.schema-node:focus-within .schema-connect,.schema-node:focus-within .schema-node-delete,.schema-node.schema-touch-active .schema-connect,.schema-node.schema-touch-active .schema-node-delete,.schema-node.schema-source .schema-connect,.schema-node.schema-source .schema-node-delete{opacity:1;pointer-events:auto;}
+.schema-node .schema-connect:focus-visible,.schema-node .schema-node-delete:focus-visible{opacity:1;pointer-events:auto;}
+.schema-workspace .relation-toolbar{margin:5px 0 8px;}
+.schema-workspace .relation-add{background:var(--ars-legacy-color-17);border-color:#A7C960;color:var(--ars-legacy-color-19);font-size:18px;line-height:1;padding:4px 12px;}
+.schema-workspace .relation-clear{margin-left:auto;background:var(--ars-legacy-color-20);color:var(--ars-legacy-color-22);}
+.relation-details{border-top:1px solid var(--ars-color-divider);padding:7px 0;}
+.relation-details>summary{cursor:pointer;font-weight:600;}
+.relation-details .relation-rule{scroll-margin:6px;}
+.relation-draft{display:grid;gap:6px;padding:8px 0;border-bottom:1px solid var(--ars-color-divider);}
+.relation-draft .control{display:grid;gap:4px;min-width:0;margin:0;}
+.relation-draft select,.relation-draft input{min-width:0;width:100%;max-width:100%;}
+.relation-draft-actions{display:flex;flex-wrap:wrap;gap:6px;}
+.schema-dialog{width:min(94vw,1120px);height:min(92dvh,900px);max-height:calc(100dvh - 16px);padding:0;overflow:hidden;box-sizing:border-box;color:var(--ars-color-text);background:var(--ars-color-surface);}
+.schema-dialog[open]{display:flex;flex-direction:column;}
+.schema-dialog::backdrop{background:#0008;}
+.schema-dialog-heading{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--ars-color-divider);flex:none;}
+.schema-dialog-body{flex:1;min-height:0;overflow:auto;padding:12px;overscroll-behavior:contain;}
+.schema-dialog .schema-viewport{max-height:65dvh;}
+
+/* 0.2.9.5 — independent schema viewport, explicit zoom, responsive rule cards. */
+.schema-workspace{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px;}
+#registryRelations .schema-sticky,#graphOverlays .panel[data-panel=schema] .schema-sticky{flex:0 1 var(--schema-preferred-width,350px);width:var(--schema-preferred-width,350px);min-width:0;max-width:100%;box-sizing:border-box;}
+.schema-workspace .relation-details{flex:1 1 300px;min-width:0;max-width:100%;box-sizing:border-box;}
+#registryRelations .schema-viewport{max-height:none;overflow:auto;min-width:0;width:100%;box-sizing:border-box;scrollbar-gutter:auto;}
+.schema-workspace .schema-viewport .relation-schema,#registryRelations .schema-viewport .relation-schema,#graphSettingsDock [data-panel=schema] .schema-viewport .relation-schema,#graphOverlays .panel[data-panel=schema] .schema-viewport .relation-schema{min-width:0;max-width:none;max-height:none;flex:none;}
+.schema-workspace .schema-viewport.schema-panning{cursor:grabbing;}
+.schema-zoom{display:flex;align-items:center;gap:4px;min-width:0;flex:1 1 155px;font-size:11px;}
+.schema-zoom input{flex:1 1 75px;min-width:30px;width:75px;max-width:130px;}
+.schema-zoom output{min-width:35px;text-align:right;font-variant-numeric:tabular-nums;}
+.schema-resize-bar{display:flex;align-items:center;justify-content:space-between;gap:6px;color:var(--ars-color-muted);}
+.schema-resize-grip{cursor:nwse-resize;touch-action:none;min-width:28px;min-height:24px;padding:0 5px;line-height:1;}
+.schema-workspace .relation-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:6px;align-items:start;}
+.schema-workspace .relation-list>.relation-rule{min-width:0;box-sizing:border-box;border:1px solid var(--ars-color-divider);padding:7px;}
+#registryRelations .relation-list>.relation-rule:last-child{border-bottom:1px solid var(--ars-color-divider);}
+.schema-workspace .relation-list>small{grid-column:1/-1;}
+
+/* 0.2.9.6 — manual edge recovery and flowing relation cards. */
+#graphOverlays>.dock-recovery-tab{position:absolute;z-index:300000;pointer-events:auto;touch-action:none;cursor:grab;display:grid;place-items:center;width:24px;height:44px;padding:0;border:1px solid var(--ars-color-control-border);border-radius:5px;background:var(--ars-color-surface);color:var(--ars-color-accent);font-size:22px;line-height:1;box-shadow:0 1px 5px #0003;}
+#graphOverlays>.dock-recovery-tab[data-edge=top],#graphOverlays>.dock-recovery-tab[data-edge=bottom]{width:44px;height:24px;}
+#graphOverlays>.dock-recovery-tab[hidden]{display:none!important;}
+#graphOverlays>.dock-recovery-tab:active{cursor:grabbing;}
+.schema-workspace{display:flow-root;container-type:inline-size;}
+#registryRelations .schema-sticky,#graphOverlays .panel[data-panel=schema] .schema-sticky{float:left;width:min(var(--schema-preferred-width,350px),100%);margin:0 10px 10px 0;}
+.schema-workspace .relation-details{display:block;border:0;padding:0;}
+.schema-workspace .relation-details>summary{margin:0 0 6px;}
+.schema-workspace .relation-list{display:block;font-size:0;padding:0;}
+.schema-workspace .relation-list>.relation-rule{display:inline-block;vertical-align:top;width:calc(100% - 6px);margin:0 6px 6px 0;font-size:12px;}
+.schema-workspace .relation-draft{display:flow-root;overflow:hidden;min-width:min(260px,100%);}
+.schema-workspace .relation-list>small{font-size:12px;}
+@container (min-width:548px){.schema-workspace .relation-list>.relation-rule{width:calc((100% - 12px)/2);}}
+.schema-workspace .relation-list>.relation-rule.relation-side-card{width:var(--relation-side-width);}
+
+/* 0.2.9.7 — shared parking and direct manipulation of the schema canvas. */
+.ars-floating[data-parked=true] *{pointer-events:none!important;}
+#registryRelations .schema-workspace .relation-details{display:block;margin:4px 0 0;padding:0;border:0;}
+#registryRelations .schema-workspace .relation-details>summary{margin:0;padding:10px;}
+.schema-workspace .rule-editor[hidden]{display:none!important;}
+.schema-workspace .rule-editor{display:block;min-width:0;}
+.schema-workspace .schema-viewport[data-schema-cursor=e],.schema-workspace .schema-viewport[data-schema-cursor=e] *{cursor:ew-resize!important;}
+.schema-workspace .schema-viewport[data-schema-cursor=s],.schema-workspace .schema-viewport[data-schema-cursor=s] *{cursor:ns-resize!important;}
+.schema-workspace .schema-viewport[data-schema-cursor=se],.schema-workspace .schema-viewport[data-schema-cursor=se] *{cursor:nwse-resize!important;}
+
+/* Relation cards and diagram use a shared selection; controls keep native cursors. */
+.relation-list .relation-rule{cursor:pointer;}
+.relation-list .relation-rule:focus-visible{outline:2px solid var(--ars-color-focus);outline-offset:-2px;}
+.schema-node.schema-endpoint-selected .schema-hit{stroke:var(--ars-color-focus);stroke-width:3;stroke-dasharray:none;fill:var(--ars-color-focus);fill-opacity:.10;}
+.schema-node.schema-endpoint-selected text{font-weight:700;}
+
+/* Grouped column visibility: checkbox selects columns, summary opens members. */
+:is(#columnMenu,.endpoint-picker) .column-class-group {margin:4px 0;min-width:0;}
+:is(#columnMenu,.endpoint-picker) .column-class-group>summary{display:flex;align-items:center;gap:7px;}
+:is(#columnMenu,.endpoint-picker) .column-class-group>summary>input{margin:0;flex:none;cursor:pointer;}
+:is(#columnMenu,.endpoint-picker) .column-class-group>summary>span{flex:1;min-width:0;overflow-wrap:anywhere;}
+:is(#columnMenu,.endpoint-picker) .column-class-group>summary>small{white-space:nowrap;font-variant-numeric:tabular-nums;}
+:is(#columnMenu,.endpoint-picker) .column-class-members{padding:2px 8px 5px 15px;}
+
+/* 0.2.9.19 — one palette, separate placement and functional states. */
+:root{--toolbar-blue:#365f86;--toolbar-bg:#f6f8fa;--toolbar-border:#adb9c5;--toolbar-active:#d5e5f2;--toolbar-disabled:#a0aab5;}
+:root[data-ars-theme=dark]{--toolbar-blue:var(--ars-color-accent);--toolbar-bg:var(--ars-color-surface);--toolbar-border:#496581;--toolbar-active:#304b64;--toolbar-disabled:#738397;}
+#toolbarSurface #toolbarRight :is(button),#graphOverlays .toolbar-text-action{background:var(--toolbar-bg);color:var(--toolbar-blue);border:1px solid var(--toolbar-border);box-shadow:none;opacity:1;}
+#toolbarSurface #toolbarRight button:not([hidden]){display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:34px;height:34px;min-width:0;min-height:0;padding:2px;border-radius:5px;}
+#toolbarSurface #toolbarRight button[data-location=menu],#toolbarSurface #toolbarRight button[hidden],#graphOverlays .toolbar-text-action[hidden]{display:none!important;}
+#toolbarSurface #toolbarRight button:hover:not(:disabled),#graphOverlays .toolbar-text-action:hover:not(:disabled){border-color:var(--toolbar-blue);}
+#toolbarSurface #toolbarRight button:active:not(:disabled),#graphOverlays .toolbar-text-action:active:not(:disabled),#toolbarSurface #toolbarRight :is(#viewModeToggle,#graphSearchToggle,#graphPathToggle,#graphExplorerToggle,#graphTemporalToggle,#settingsToggle,#exportImage)[aria-expanded=true],#toolbarSurface #toolbarRight :is(#fit[aria-pressed=true],#transportToggle[aria-pressed=true]) ,#graphOverlays .toolbar-text-action[aria-pressed=true]{background:var(--toolbar-active);color:var(--toolbar-blue);border-color:var(--toolbar-blue);box-shadow:none;}
+#toolbarSurface #toolbarRight button:disabled,#graphOverlays .toolbar-text-action:disabled{color:var(--toolbar-disabled);border-color:var(--toolbar-border);opacity:.55;cursor:default;background:var(--toolbar-bg);}
+#toolbarSurface #toolbarRight button:focus-visible,#graphOverlays .toolbar-text-action:focus-visible{outline:2px solid var(--toolbar-blue);outline-offset:2px;}
+#toolbarSurface #toolbarRight button svg{pointer-events:none;flex:none;}
+#toolbarSurface #toolbarRight #graphTools{display:block;position:absolute;inset:0;margin:0;padding:0;pointer-events:none;}
+#toolbarSurface #toolbarRight{display:flex;align-items:center;justify-content:flex-start;gap:5px;pointer-events:none;}
+#toolbarSurface #toolbarRight button{pointer-events:auto;}
+/* Same absolute geometry for every anchor, independent of header grid tracks. */
+#toolbarSurface #toolbarRight{position:absolute;inset:auto;grid-column:auto;grid-row:auto;display:block;z-index:20;min-width:0;max-width:none;min-height:0;max-height:none;margin:0;padding:0;transform:none;overflow:visible;}
+#toolbarSurface #toolbarRight button:not([hidden]){position:absolute;margin:0;}
+#toolbarRight .toggle-pair,#toolbarRight .transport-pair{display:none;}
+#toolbarRight .transport-dynamic{display:block;}
+#toolbarRight .transport-dynamic .transport-play,#toolbarRight .transport-dynamic .transport-stop{color:inherit;}
+#toolbarRight .transport-dynamic .transport-stop,#toolbarRight #transportToggle[data-state=running] .transport-dynamic .transport-play{display:none;}
+#toolbarRight #transportToggle[data-state=running] .transport-dynamic .transport-stop{display:inline;}
+:root[data-toolbar-icons=slash] #toolbarSurface #toolbarRight :is(#transportToggle,#restart,#themeToggle,#fullscreenToggle){width:48px;}
+:root[data-toolbar-icons=slash] #toolbarRight :is(.toggle-dynamic,.transport-dynamic,.build-icon){display:none!important;}
+:root[data-toolbar-icons=slash] #toolbarRight :is(.toggle-pair,.transport-pair){display:block;}
+#toolbarRight :is(.toggle-pair,.transport-pair) :is(.pair-first,.pair-second,.transport-play,.transport-stop){color:inherit;opacity:.34;}
+#toolbarRight .toggle-pair .pair-slash,#toolbarRight .transport-pair .transport-slash{color:inherit;opacity:.5;}
+#toolbarRight #restart[data-mode=build] .pair-first,#toolbarRight #restart[data-mode=refresh] .pair-second,#toolbarRight #transportToggle:not([data-state=running]) .transport-pair .transport-play,#toolbarRight #transportToggle[data-state=running] .transport-pair .transport-stop,#toolbarRight #themeToggle[aria-pressed=false] .pair-first,#toolbarRight #themeToggle[aria-pressed=true] .pair-second,#toolbarRight #fullscreenToggle[aria-pressed=false] .pair-first,#toolbarRight #fullscreenToggle[aria-pressed=true] .pair-second{opacity:1;}
+.toolbar-preferences{display:grid;gap:8px;min-width:0;}
+.toolbar-pref-label{font-size:12px;font-weight:600;}
+.toolbar-position-selector{width:100%;height:auto;display:block;border:1px solid var(--toolbar-border);border-radius:5px;color:var(--toolbar-blue);}
+.toolbar-preview-background{fill:var(--toolbar-bg);}
+.toolbar-position-selector polygon{fill:transparent;stroke:var(--toolbar-border);stroke-opacity:.45;stroke-width:.7;cursor:pointer;}
+.toolbar-position-selector polygon.selected{fill:var(--toolbar-blue);fill-opacity:.12;}
+.toolbar-position-selector polygon.hovered,.toolbar-position-selector polygon:focus-visible{fill:var(--toolbar-blue);fill-opacity:.23;outline:none;}
+.toolbar-preview-image{opacity:1;}
+.toolbar-preview-button{fill:var(--toolbar-bg);stroke:var(--toolbar-border);}.toolbar-preview-button.active{fill:var(--toolbar-active);stroke:var(--toolbar-blue);}
+.toolbar-position-label{text-align:center;}
+.toolbar-location-grid{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:6px 12px;font-size:12px;}
+.toolbar-location-grid input{justify-self:center;accent-color:var(--toolbar-blue);margin:0;}
+.toolbar-menu-actions{display:grid;gap:4px;}
+#graphOverlays .toolbar-text-action{text-align:left;min-height:27px;padding:3px 7px;}
+#graphOverlays [data-panel=additional-functions].registry-unavailable{display:none!important;}
+#exportDialog[open]{position:fixed;inset:0;z-index:10000;margin:auto;}
+#widgetToolbar{z-index:8!important;}
+
+/* Viewport overlay, outside the old header and its grid/paint bounds. */
+#widgetToolbar,#widgetToolbar.switch-in-menu{display:block;height:44px;min-height:44px;padding:0;pointer-events:none;}
+#toolbarSurface{position:fixed;inset:0;z-index:30;overflow:visible;pointer-events:none;isolation:isolate;}
+#toolbarSurface #toolbarLeft{position:absolute;display:flex;flex-direction:row;flex-wrap:wrap;justify-content:flex-start;align-items:center;align-content:center;width:max-content;max-width:calc(100% - 24px);gap:4px;pointer-events:none;min-width:0;margin:0;}
+#toolbarSurface #toolbarLeft #graphStats{margin:0;white-space:normal;overflow-wrap:anywhere;max-width:100%;}
+#toolbarSurface #toolbarLeft button,#toolbarSurface #arsBuildDetails{pointer-events:auto;}
+#toolbarSurface #recordFocusStatus{flex-wrap:wrap;background:var(--ars-color-surface);border-radius:4px;padding:2px 4px;}
+#toolbarSurface #arsBuildDetails{position:fixed;inset:auto;margin:0;max-width:calc(100vw - 24px);max-height:calc(100vh - 24px);overflow:auto;}
+.toolbar-preview-stats{fill:var(--ars-color-muted);font-family:system-ui,sans-serif;pointer-events:none;}
+.toolbar-preview-stats-bg{fill:var(--ars-color-surface);stroke:var(--toolbar-border);stroke-width:.7;pointer-events:none;}
+
+/* 0.2.9.19 — explicit bulk placement and safe context settings. */
+.toolbar-gear-option{display:flex;align-items:center;gap:7px;font-size:12px;cursor:pointer;}
+.toolbar-gear-option input{margin:0;accent-color:var(--toolbar-blue);flex:none;}
+.toolbar-gear-hint,.toolbar-location-count{font-size:11px;color:var(--ars-color-muted);}
+.toolbar-gear-hint[hidden]{display:none;}
+.toolbar-bulk-actions{display:flex;gap:5px;flex-wrap:wrap;}
+.toolbar-bulk-actions button{flex:1 1 auto;font-size:12px;padding:4px 6px;}
+
+#graphOverlays .dock-context-close{position:absolute;right:5px;top:0;width:23px;height:26px;padding:0;border:0;background:transparent;color:inherit;font-size:18px;line-height:1;}
+#graphOverlays .dock-context-close:hover{background:var(--ars-color-hover);}
+#graphOverlays .dock-context-close[hidden]{display:none!important;}
+#graphOverlays .dock-drag-rail:has(.dock-context-close:not([hidden])){padding-right:55px;}
+#graphOverlays .dock-drag-rail:has(.dock-context-close:not([hidden])) .dock-return{right:30px;}
+
+/* The registry and relation endpoint picker share the class hierarchy styles. */
+.endpoint-control>select[hidden]{display:none!important;}
+.endpoint-trigger{display:flex;align-items:center;justify-content:space-between;gap:6px;width:100%;min-width:0;text-align:left;padding:4px;}
+.endpoint-trigger>span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;}
+.endpoint-chevron{flex:none;color:var(--ars-color-muted);}
+.endpoint-picker{position:fixed;z-index:30000;overflow:auto;overscroll-behavior:contain;background:var(--ars-color-surface);color:var(--ars-color-text);border:1px solid var(--ars-color-panel-border);border-radius:6px;box-shadow:0 6px 22px #0004;padding:8px;}
+.endpoint-picker .column-class-group>summary{padding:10px;background:var(--ars-color-panel-heading);font-weight:600;list-style:none;}
+.endpoint-picker .column-class-group>summary::-webkit-details-marker{display:none;}
+.endpoint-picker .column-class-group input{accent-color:var(--ars-color-accent);}
+.endpoint-picker .column-class-group>summary>small{color:var(--ars-color-muted);}
+.endpoint-picker .endpoint-singleton>summary::after{display:none;}
+.endpoint-picker .checkrow{cursor:pointer;}
