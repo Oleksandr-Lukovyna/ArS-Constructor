@@ -1,11 +1,11 @@
 // Presentation only: preserve the exact source rows of the selected graph element.
-import {clean,casefold,SPLIT_COLUMNS} from './graph-model.mjs';
+import {clean,casefold,splitValueParts} from './graph-model.mjs';
 const equal=(a,b)=>!!clean(a)&&casefold(clean(a))===casefold(clean(b));
 // Keep original spelling, spaces and separators, using the graph's own token boundaries.
 export function markedParts(value,column,labels){
  const raw=String(value??'');if(!labels.length)return [{text:raw,bold:false}];
- const parts=SPLIT_COLUMNS.has(column)?raw.split(/([,;]+)/):[raw];
- return parts.map((text,i)=>({text,bold:(!SPLIT_COLUMNS.has(column)||i%2===0)&&labels.some(label=>equal(text,label))}));
+ const parts=splitValueParts(raw,column);
+ return parts.map((text,i)=>({text,bold:(i%2===0)&&labels.some(label=>equal(text,label))}));
 }
 function matches(row,column,node){
  if(!node.sourceColumns?.includes(column))return false;

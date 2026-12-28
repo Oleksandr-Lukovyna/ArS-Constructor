@@ -9,6 +9,15 @@ export const FIELDS = new Map([
   ['AC',['institution','SUPPORTED']],
 ]);
 export const SPLIT_COLUMNS = new Set(['D','F','G','AB']);
+// Canonical registry separator: a pipe surrounded by whitespace. A literal pipe
+// inside a regular expression or unspaced text is not a list separator.
+export const PIPE_COLUMNS = new Set(['B','D','F','G','H','M','N','Q','R','S','T','U','W','X','AA','AB','AC','AD']);
+export function splitValueParts(value,column) {
+  const raw=String(value??'');
+  const legacy=SPLIT_COLUMNS.has(column), pipe=PIPE_COLUMNS.has(column);
+  const delimiter=legacy&&pipe?/(\s+\|\s+|[,;\n]+)/u:pipe?/(\s+\|\s+)/u:legacy?/([,;\n]+)/u:null;
+  return delimiter?raw.split(delimiter):[raw];
+}
 export const ALLOWED_CONNECTIONS = [
   ['person','work'], ['person','publisher'], ['person','language'],
   ['language','work'], ['publisher','work'], ['publisher','city'],
@@ -26,7 +35,7 @@ export function clean(value) {
 }
 export function splitValues(value, column) {
   const text=clean(value); if(!text) return [];
-  return [...new Set((SPLIT_COLUMNS.has(column)?text.split(/[,;\n]+/):[text]).map(clean).filter(s=>s&&!/^(?:та|і) +ін\.?$/iu.test(s)))];
+  return [...new Set(splitValueParts(value,column).filter((_,i)=>i%2===0).map(clean).filter(s=>s&&!/^(?:та|і) +ін\.?$/iu.test(s)))];
 }
 export function parseYear(value) { const m=clean(value).match(/^(1[5-9]\d{2}|20\d{2})(?:\.0)?$/); return m?Number(m[1]):-1; }
 const pairKey=(a,b)=>JSON.stringify([a,b].sort());
