@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "bundle": "libraries-046e36cf0f06ed56c19b.mjs",
+  "packages": {
+    "node_modules/graphology": {
+      "name": "graphology",
+      "version": "0.25.4",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/graphology/-/graphology-0.25.4.tgz",
+      "integrity": "sha512-33g0Ol9nkWdD6ulw687viS8YJQBxqG5LWII6FI6nul0pq6iM2t5EKquOTFDbyTblRB3O9I+7KX4xI8u5ffekAQ==",
+      "notices": [
+        "LICENSES/node_modules_graphology-0.25.4-LICENSE.txt"
+      ]
+    },
+    "node_modules/sigma": {
+      "name": "sigma",
+      "version": "3.0.2",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/sigma/-/sigma-3.0.2.tgz",
+      "integrity": "sha512-/BUbeOwPGruiBOm0YQQ6ZMcLIZ6tf/W+Jcm7dxZyAX0tK3WP9/sq7/NAWBxPIxVahdGjCJoGwej0Gdrv0DxlQQ==",
+      "notices": [
+        "LICENSES/node_modules_sigma-3.0.2-LICENSE.txt"
+      ]
+    },
+    "node_modules/events": {
+      "name": "events",
+      "version": "3.3.0",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/events/-/events-3.3.0.tgz",
+      "integrity": "sha512-mQw+2fkQbALzQ7V0MY0IqdnXNOeTtP4r0lN9z7AAawCXgqea7bDii20AYrIBrFd/Hx0M2Ocz6S111CaFkUcb0Q==",
+      "notices": [
+        "LICENSES/node_modules_events-3.3.0-LICENSE"
+      ]
+    },
+    "node_modules/graphology-utils": {
+      "name": "graphology-utils",
+      "version": "2.5.2",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/graphology-utils/-/graphology-utils-2.5.2.tgz",
+      "integrity": "sha512-ckHg8MXrXJkOARk56ZaSCM1g1Wihe2d6iTmz1enGOz4W/l831MBCKSayeFQfowgF8wd+PQ4rlch/56Vs/VZLDQ==",
+      "notices": [
+        "LICENSES/node_modules_graphology-utils-2.5.2-LICENSE.txt"
+      ]
+    },
+    "node_modules/graphology-layout-forceatlas2": {
+      "name": "graphology-layout-forceatlas2",
+      "version": "0.10.1",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/graphology-layout-forceatlas2/-/graphology-layout-forceatlas2-0.10.1.tgz",
+      "integrity": "sha512-ogzBeF1FvWzjkikrIFwxhlZXvD2+wlY54lqhsrWprcdPjopM2J9HoMweUmIgwaTvY4bUYVimpSsOdvDv1gPRFQ==",
+      "notices": [
+        "LICENSES/node_modules_graphology-layout-forceatlas2-0.10.1-LICENSE.txt"
+      ]
+    }
+  },
+  "files": {
+    "libraries-046e36cf0f06ed56c19b.mjs": "046e36cf0f06ed56c19b31312a53833bc9ce51408bd4e546c7ffc3be19bcb833",
+    "config.mjs": "9063342918b15f3dd3615e3c1161f8a9df51dcc98fc3f31f74fe1077e492218d",
+    "package-lock.json": "6593b348db542f6e9d4e9387d67f0c392cff7e262ab222d2a0522d2a57ea5fe1",
+    "LICENSES/node_modules_events-3.3.0-LICENSE": "631987b7616a325a5b97566c232418481ddf7dbb5ecadefb991e791876cc2599",
+    "LICENSES/node_modules_graphology-0.25.4-LICENSE.txt": "9d396b4882c329077f32861c0d6822dcee48f2d0ff6196d8459af70844196275",
+    "LICENSES/node_modules_graphology-layout-forceatlas2-0.10.1-LICENSE.txt": "9d396b4882c329077f32861c0d6822dcee48f2d0ff6196d8459af70844196275",
+    "LICENSES/node_modules_graphology-utils-2.5.2-LICENSE.txt": "597c30078622c20d8e62f9d96b4d2b9f9013b9668b778a55eb00810d093cd08c",
+    "LICENSES/node_modules_sigma-3.0.2-LICENSE.txt": "2d6beb4435a5186414986ef25facdea68619d0f3e1043b9a795f5c6233914013"
+  },
+  "lockSHA256": "6593b348db542f6e9d4e9387d67f0c392cff7e262ab222d2a0522d2a57ea5fe1"
+}
